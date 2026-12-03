@@ -1,5 +1,5 @@
 ---
-title: "代码审计学习笔记"
+title: "php代码审计学习"
 description: "PHP 代码审计学习记录：SQL 注入、宽字节注入、文件包含、反序列化链与常见 CMS 的审计思路。"
 pubDatetime: 2024-09-01T00:00:00+08:00
 tags:
@@ -7,11 +7,12 @@ tags:
   - PHP
   - 安全
 draft: false
+hideEditPost: true
 ---
 
 学习自dada师傅的代码审计课程
 
-
+## Table of contents
 
 ## dada
 
