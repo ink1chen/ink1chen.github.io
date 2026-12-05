@@ -5,15 +5,26 @@
  * @param body - Raw markdown/MDX string content
  * @param wordsPerMinute - Average reading speed for Latin text (default: 200 wpm)
  * @param cjkCharsPerMinute - Average reading speed for CJK characters (default: 400 cpm)
+ * @param codeLinesPerMinute - Average reading speed for code blocks (default: 40 lines/min)
  * @returns Formatted string like "3 min read" or "< 1 min read"
  */
 export function getReadingTime(
   body: string,
   wordsPerMinute = 200,
-  cjkCharsPerMinute = 400
+  cjkCharsPerMinute = 400,
+  codeLinesPerMinute = 40
 ): string {
   // Strip frontmatter
   const withoutFrontmatter = body.replace(/^---[\s\S]*?---\n?/, "");
+
+  // Code blocks are stripped from the prose count below, but they still take
+  // time to read — count their lines separately.
+  const codeLineCount = (
+    withoutFrontmatter.match(/```[\s\S]*?```/g) ?? []
+  ).reduce(
+    (total, block) => total + Math.max(0, block.split("\n").length - 2),
+    0
+  );
 
   // Strip common markdown/MDX syntax that isn't real words
   const plainText = withoutFrontmatter
@@ -36,7 +47,9 @@ export function getReadingTime(
   );
   const wordCount = nonCjkText.split(" ").filter(Boolean).length;
   const minutes = Math.ceil(
-    cjkCharCount / cjkCharsPerMinute + wordCount / wordsPerMinute
+    cjkCharCount / cjkCharsPerMinute +
+      wordCount / wordsPerMinute +
+      codeLineCount / codeLinesPerMinute
   );
 
   return minutes < 1 ? "< 1 min read" : `${minutes} min read`;
