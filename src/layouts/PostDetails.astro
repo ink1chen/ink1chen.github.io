@@ -432,7 +432,6 @@ const nextPost =
       heading.appendChild(link);
     }
   }
-  addHeadingLinks();
 
   /** Attaches copy buttons to code blocks in the document,
    * allowing users to copy code easily. */
@@ -482,7 +481,16 @@ const nextPost =
       }, 700);
     }
   }
-  attachCopyButtons();
+
+  // Defer DOM-heavy enhancements so the new page becomes interactive first.
+  const runWhenIdle = window.requestIdleCallback
+    ? window.requestIdleCallback
+    : callback => window.setTimeout(callback, 1);
+
+  runWhenIdle(() => {
+    addHeadingLinks();
+    attachCopyButtons();
+  });
 
   /* Go to page start after page swap */
   document.addEventListener("astro:after-swap", () =>

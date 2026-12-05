@@ -124,7 +124,7 @@ docker run -d -p 25:25 -p 80:80 -p 443:443 -p 465:465 -v $(pwd)/config:/work/con
 
 
 
-![image-20250622121647668](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622121647668.png)
+![image-20250622121647668](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622121647668.png?imageMogr2/format/webp)
 
 除了0click劫持以外其实还可以用作钓鱼等等，qq邮箱这里试了下个人的默认是不拦截的
 
@@ -144,11 +144,11 @@ oauth劫持跳转的界面如果可以插入图片链接（dom xss），或者�
 
 
 
-![image-20250622125052563](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622125052563.png)
+![image-20250622125052563](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622125052563.png?imageMogr2/format/webp)
 
 
 
-![image-20250622125224716](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622125224716.png)
+![image-20250622125224716](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622125224716.png?imageMogr2/format/webp)
 
 本地测试了一下似乎我的chrome版本不会自动带refer，估计是修复了
 
@@ -175,7 +175,7 @@ oauth劫持跳转的界面如果可以插入图片链接（dom xss），或者�
 
 两者一起出现的时候是可以的
 
-![image-20250622130254240](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622130254240.png)
+![image-20250622130254240](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250622130254240.png?imageMogr2/format/webp)
 
 ### 视频range攻击
 
@@ -452,7 +452,7 @@ Origin
 X-Forwarded-Host
 ```
 
-![image-20250703110926808](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703110926808.png)
+![image-20250703110926808](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703110926808.png?imageMogr2/format/webp)
 
 
 
@@ -493,11 +493,11 @@ Node.js
 
 
 
-![image-20250703112457963](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703112457963.png)
+![image-20250703112457963](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703112457963.png?imageMogr2/format/webp)
 
 
 
-![image-20250703112956782](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703112956782.png)
+![image-20250703112956782](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250703112956782.png?imageMogr2/format/webp)
 
 
 
@@ -752,7 +752,7 @@ https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU1NDkwMzAyMg==&action=getalbum&a
 
 [Project Zero：进入 Vault：HashiCorp Vault 中的身份验证问题](https://googleprojectzero.blogspot.com/
 
-![image-20251112161859231](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112161859231.png)
+![image-20251112161859231](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112161859231.png?imageMogr2/format/webp)
 
 ```go
 go xml解析器忽略除了红色字体以外的json格式内容
@@ -919,11 +919,11 @@ func main() {
 }
 ```
 
-![image-20251112153111097](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112153111097.png)
+![image-20251112153111097](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112153111097.png?imageMogr2/format/webp)
 
 
 
-![image-20251112162048298](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112162048298.png)
+![image-20251112162048298](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112162048298.png?imageMogr2/format/webp)
 
 
 
@@ -937,7 +937,7 @@ json.NewDecoder方法，可以在后面添加垃圾数据
 
 
 
-![image-20251112162153991](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112162153991.png)
+![image-20251112162153991](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251112162153991.png?imageMogr2/format/webp)
 
 
 
@@ -987,7 +987,7 @@ Use the find tool and identify all python files in this code base
 
 
 
-![image-20251116121004955](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251116121004955.png)
+![image-20251116121004955](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20251116121004955.png?imageMogr2/format/webp)
 
 
 

@@ -51,7 +51,7 @@ https://mp.weixin.qq.com/s/pvyIt1X64oQkuHgYQ65yaA
 
 
 
-![image-20250702111059010](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702111059010.png)
+![image-20250702111059010](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702111059010.png?imageMogr2/format/webp)
 
 
 
@@ -69,7 +69,7 @@ host 头 content-type
 
 
 
-![image-20250702111449179](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702111449179.png)
+![image-20250702111449179](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702111449179.png?imageMogr2/format/webp)
 
 ```verilog
  x-http-method-override: HEAD 
@@ -78,9 +78,9 @@ X-Forwarded-Scheme
 
 **header 头fuzz功能**   !!!!!!!!!!!!!!!!!!!!
 
-![image-20250702112035811](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702112035811.png)
+![image-20250702112035811](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702112035811.png?imageMogr2/format/webp)
 
-![image-20250702112412069](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702112412069.png)
+![image-20250702112412069](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250702112412069.png?imageMogr2/format/webp)
 
 
 
@@ -120,7 +120,7 @@ accept-version
 
 
 
-![image-20250123200532616](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250123200532616.png)
+![image-20250123200532616](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250123200532616.png?imageMogr2/format/webp)
 
 
 
@@ -222,7 +222,7 @@ Location: /login/?lang=en
 
 ```
 
-![image-20250124181548567](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250124181548567.png)
+![image-20250124181548567](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250124181548567.png?imageMogr2/format/webp)
 
 
 
@@ -234,7 +234,7 @@ Vary: origin
 
 表名当前origin参数一定是一个缓存键，输入试试
 
-![image-20250124181622767](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250124181622767.png)
+![image-20250124181622767](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250124181622767.png?imageMogr2/format/webp)
 
 不同的origin值都是miss 说明Origin是一个缓存键
 
@@ -287,4 +287,4 @@ Origin: x%0d%0aContent-Length:%208%0d%0a%0d%0aalert(1)$$$$
 
 
 
-![image-20261205223211029](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205223211029.png)
+![image-20261205223211029](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205223211029.png?imageMogr2/format/webp)

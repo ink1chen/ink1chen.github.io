@@ -20,7 +20,7 @@ hideEditPost: true
 
 
 
-![image-20240925095807477](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925095807477.png)
+![image-20240925095807477](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925095807477.png?imageMogr2/format/webp)
 
 ### 排序
 
@@ -30,7 +30,7 @@ hideEditPost: true
 
 
 
-![image-20240923102857528](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240923102857528.png)
+![image-20240923102857528](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240923102857528.png?imageMogr2/format/webp)
 
 
 
@@ -116,7 +116,7 @@ int main() {
 
 ##### 逆序对的数量
 
-![image-20240925192328056](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925192328056.png)
+![image-20240925192328056](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925192328056.png?imageMogr2/format/webp)
 
 ```c++
 #include <iostream>
@@ -332,7 +332,7 @@ AcWing 789. 数的范围
 
 
 
-![image-20240925093622138](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925093622138.png)
+![image-20240925093622138](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925093622138.png?imageMogr2/format/webp)
 
 
 
@@ -443,7 +443,7 @@ while(r-l>1e-8)
 1e6 / 1e6
 ```
 
-![image-20241013104700385](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013104700385.png)
+![image-20241013104700385](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013104700385.png?imageMogr2/format/webp)
 
 
 
@@ -453,7 +453,7 @@ while(r-l>1e-8)
 数字存放存数组，数组低位存数字低位
 ```
 
-![image-20241013104818761](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013104818761.png)
+![image-20241013104818761](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013104818761.png?imageMogr2/format/webp)
 
 
 
@@ -461,7 +461,7 @@ while(r-l>1e-8)
 原因：如果存在进位，仅仅需要向数组末位增加数字，而向首位增加数字需要移动整个数组
 ```
 
-![image-20241013105508356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013105508356.png)
+![image-20241013105508356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013105508356.png?imageMogr2/format/webp)
 
 
 
@@ -551,7 +551,7 @@ int main()
 
 乘法 类似于加法
 
-![image-20241013125928288](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013125928288.png)
+![image-20241013125928288](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013125928288.png?imageMogr2/format/webp)
 
 ```c++
 #include <iostream>
@@ -621,7 +621,7 @@ int main()
 
 ### 前缀和
 
-![image-20241013141202503](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013141202503.png)
+![image-20241013141202503](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013141202503.png?imageMogr2/format/webp)
 
 ```c++
 #include <iostream>
@@ -650,13 +650,13 @@ A(n) = S(n) -S(n-1) 的思路 对于每次查询就不用多去遍历
 
 二位求矩阵的Sij
 
-![image-20241013210540983](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013210540983.png)
+![image-20241013210540983](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013210540983.png?imageMogr2/format/webp)
 
 ```c++
 这里说的就是把要算的数字位置分割出来计算Aij,和Sij都要根据之前算出的进行推出，lei's
 ```
 
-![image-20241013210842335](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013210842335.png)
+![image-20241013210842335](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241013210842335.png?imageMogr2/format/webp)
 
 
 
@@ -674,7 +674,7 @@ A(n) = S(n) -S(n-1) 的思路 对于每次查询就不用多去遍历
 
 
 
-![image-20241017193558959](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017193558959.png)
+![image-20241017193558959](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017193558959.png?imageMogr2/format/webp)
 
 
 
@@ -713,7 +713,7 @@ S2 = A1 + A2
     
 ```
 
-![image-20241017195004362](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017195004362.png)
+![image-20241017195004362](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017195004362.png?imageMogr2/format/webp)
 
  
 
@@ -765,7 +765,7 @@ int main()
 其中aij是前缀和矩阵，bij是差分矩阵
 ```
 
-![image-20241017212525930](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017212525930.png)
+![image-20241017212525930](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017212525930.png?imageMogr2/format/webp)
 
 向bij加值，会影响其这一点到左下角的所有的值
 
@@ -773,7 +773,7 @@ int main()
 
 
 
-![image-20241017213005028](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017213005028.png)
+![image-20241017213005028](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241017213005028.png?imageMogr2/format/webp)
 
 
 
@@ -834,7 +834,7 @@ int main()
 
 
 
-![image-20241018110812613](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241018110812613.png)
+![image-20241018110812613](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241018110812613.png?imageMogr2/format/webp)
 
 输入
 
@@ -870,7 +870,7 @@ int main()
 }
 ```
 
-![image-20241019185743677](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019185743677.png)
+![image-20241019185743677](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019185743677.png?imageMogr2/format/webp)
 
 
 
@@ -909,7 +909,7 @@ int main()
 这里存在单调性，就是i往后走的时候，j一定往后走
 ```
 
-![image-20241019195300717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019195300717.png)
+![image-20241019195300717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019195300717.png?imageMogr2/format/webp)
 
 
 
@@ -943,7 +943,7 @@ int main()
 lowbit(x) 返回x的最后一位1
 ```
 
-![image-20241019201708157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019201708157.png)
+![image-20241019201708157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019201708157.png?imageMogr2/format/webp)
 
 ```c++
 x & -x
@@ -952,7 +952,7 @@ x & -x = x&(~x + 1)
 
 ```
 
-![image-20241019202058267](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019202058267.png)
+![image-20241019202058267](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019202058267.png?imageMogr2/format/webp)
 
 
 
@@ -989,7 +989,7 @@ int main()
 
 模板
 
-![image-20241019204519748](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019204519748.png)
+![image-20241019204519748](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019204519748.png?imageMogr2/format/webp)
 
 
 
@@ -1011,11 +1011,11 @@ int find(int x)
 }
 ```
 
-![image-20241019204504933](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019204504933.png)
+![image-20241019204504933](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019204504933.png?imageMogr2/format/webp)
 
 #### 区间和
 
-![image-20241019205225281](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019205225281.png)
+![image-20241019205225281](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241019205225281.png?imageMogr2/format/webp)
 
 
 
@@ -1151,9 +1151,9 @@ int main() {
 
 unique函数实现
 
-![image-20241020101149683](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020101149683.png)
+![image-20241020101149683](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020101149683.png?imageMogr2/format/webp)
 
-![image-20241020103042953](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020103042953.png)
+![image-20241020103042953](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020103042953.png?imageMogr2/format/webp)
 
 
 
@@ -1200,9 +1200,9 @@ void merge(vector<PII> &segs)
 }
 ```
 
-![image-20241020104030573](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020104030573.png)
+![image-20241020104030573](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020104030573.png?imageMogr2/format/webp)
 
-![image-20241020104217242](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020104217242.png)
+![image-20241020104217242](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020104217242.png?imageMogr2/format/webp)
 
 
 
@@ -1210,7 +1210,7 @@ void merge(vector<PII> &segs)
 区间存在交集（有相同端点也算）可以将区间合并
 ```
 
-![image-20241020110154945](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020110154945.png)
+![image-20241020110154945](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020110154945.png?imageMogr2/format/webp)
 
 
 
@@ -1272,11 +1272,11 @@ int main()
 
 
 
-![image-20241021092109399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021092109399-1729473670007-1.png)
+![image-20241021092109399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021092109399-1729473670007-1.png?imageMogr2/format/webp)
 
 
 
-![image-20241021092410536](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021092410536.png)
+![image-20241021092410536](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021092410536.png?imageMogr2/format/webp)
 
 
 
@@ -1322,13 +1322,13 @@ int main()
 
 
 
-![image-20241021095714614](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021095714614.png)
+![image-20241021095714614](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021095714614.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20241021101022887](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021101022887.png)
+![image-20241021101022887](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021101022887.png?imageMogr2/format/webp)
 
 
 
@@ -1336,7 +1336,7 @@ y = x +b
 
 
 
-![image-20241021101256707](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021101256707.png)
+![image-20241021101256707](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021101256707.png?imageMogr2/format/webp)
 
 #### n皇后
 
@@ -1394,7 +1394,7 @@ int main()
         puts(""); 会输出换行
 ```
 
-![image-20241021115533960](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021115533960.png)
+![image-20241021115533960](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021115533960.png?imageMogr2/format/webp)
 
 ```c++
 另外一种暴力判断每个格子是否放皇后的做法，效率低一点
@@ -1402,7 +1402,7 @@ int main()
 
 ### bfs
 
-![image-20241021204630328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021204630328.png)
+![image-20241021204630328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021204630328.png?imageMogr2/format/webp)
 
 
 
@@ -1410,7 +1410,7 @@ bfs一般求边权为1
 
 
 
-![image-20241021205610266](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021205610266-1729515371181-1.png)
+![image-20241021205610266](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241021205610266-1729515371181-1.png?imageMogr2/format/webp)
 
 ```c++
 #include <cstring>
@@ -1461,11 +1461,11 @@ int main()
 }
 ```
 
-![image-20241022203902530](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241022203902530.png)
+![image-20241022203902530](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241022203902530.png?imageMogr2/format/webp)
 
 
 
-![image-20241023090120209](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023090120209.png)
+![image-20241023090120209](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023090120209.png?imageMogr2/format/webp)
 
 记录最端路径
 
@@ -1540,7 +1540,7 @@ int main()
 
 ### 动态规划
 
-![image-20241023102349314](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023102349314.png)
+![image-20241023102349314](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023102349314.png?imageMogr2/format/webp)
 
 #### 背包问题
 
@@ -1550,7 +1550,7 @@ int main()
 背包容量N，物品体积v，价值w，物品只能用0次或者1次，求当V总<=V时候，w的最大值
 ```
 
-![image-20241023103739605](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023103739605.png)
+![image-20241023103739605](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241023103739605.png?imageMogr2/format/webp)
 
 [【0-1背包问题 】详细解析+图解+详细代码-CSDN博客](https://blog.csdn.net/qq_40802813/article/details/119579370)
 
@@ -1639,7 +1639,7 @@ int main()
 
 [3. 完全背包问题 - AcWing题库](https://www.acwing.com/problem/content/3/)
 
-![image-20241030203155289](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241030203155289.png)
+![image-20241030203155289](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241030203155289.png?imageMogr2/format/webp)
 
 朴素写法
 
@@ -1691,7 +1691,7 @@ int main()
 优化为f[j] = max(f[j], f[j-w[i]]+v[i])  //我这里统一w代表weight，v代表value呢
 ```
 
-![image-20241030212310741](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241030212310741.png)
+![image-20241030212310741](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241030212310741.png?imageMogr2/format/webp)
 
 
 

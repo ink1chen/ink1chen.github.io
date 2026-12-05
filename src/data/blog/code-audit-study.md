@@ -227,7 +227,7 @@ mix::get_flag
 
 
 
-![image-20240815092106425](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815092106425.png)
+![image-20240815092106425](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815092106425.png?imageMogr2/format/webp)
 
 
 
@@ -265,33 +265,33 @@ xdebug.mode=debug
 
 
 
-![image-20240815204722533](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204722533.png)
+![image-20240815204722533](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204722533.png?imageMogr2/format/webp)
 
 
 
-![image-20240815204745469](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204745469.png)
+![image-20240815204745469](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204745469.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20240815204756742](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204756742.png)
+![image-20240815204756742](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204756742.png?imageMogr2/format/webp)
 
 
 
-![image-20240815204804090](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204804090.png)
+![image-20240815204804090](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204804090.png?imageMogr2/format/webp)
 
 
 
-![image-20240815204818025](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204818025.png)
+![image-20240815204818025](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204818025.png?imageMogr2/format/webp)
 
 
 
-![image-20240815204831892](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204831892.png)
+![image-20240815204831892](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204831892.png?imageMogr2/format/webp)
 
 
 
-![image-20240815204841386](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204841386.png)
+![image-20240815204841386](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204841386.png?imageMogr2/format/webp)
 
 
 
@@ -299,13 +299,13 @@ xdebug.mode=debug
 
 
 
-![image-20240815204912057](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204912057.png)
+![image-20240815204912057](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204912057.png?imageMogr2/format/webp)
 
 启动插件访问就可以调试了
 
 
 
-![image-20240815204938203](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204938203.png)
+![image-20240815204938203](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240815204938203.png?imageMogr2/format/webp)
 
 
 
@@ -332,17 +332,17 @@ mvc结构采用index.php等文件作为程序接口避免文件未鉴权的情�
 
 ```
 
-![image-20240816112712634](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112712634.png)
+![image-20240816112712634](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112712634.png?imageMogr2/format/webp)
 
 
 
-![image-20240816112724984](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112724984.png)
+![image-20240816112724984](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112724984.png?imageMogr2/format/webp)
 
-![image-20240816112736782](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112736782.png)
+![image-20240816112736782](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112736782.png?imageMogr2/format/webp)
 
 
 
-![image-20240816112748366](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112748366.png)
+![image-20240816112748366](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240816112748366.png?imageMogr2/format/webp)
 
 
 
@@ -463,11 +463,11 @@ v=1&appid=1&data=5eefBFYGUgNWUQNSUVAHBwcHBgUFBQEAB1IEVQQEVAdQXQRWH1sNUA4EXSIQRRk
 
 进行解密调用如下函数进行变量覆盖以及解密操作
 
-![image-20241001182000137](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182000137.png)
+![image-20241001182000137](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182000137.png?imageMogr2/format/webp)
 
 
 
-![image-20241001182103204](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182103204.png)
+![image-20241001182103204](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182103204.png?imageMogr2/format/webp)
 
 
 
@@ -475,13 +475,13 @@ v=1&appid=1&data=5eefBFYGUgNWUQNSUVAHBwcHBgUFBQEAB1IEVQQEVAdQXQRWH1sNUA4EXSIQRRk
 
 
 
-![image-20241001182200682](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182200682.png)
+![image-20241001182200682](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182200682.png?imageMogr2/format/webp)
 
 
 
 进入数据查询阶段
 
-![image-20241001182311290](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182311290.png)
+![image-20241001182311290](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001182311290.png?imageMogr2/format/webp)
 
 
 
@@ -521,7 +521,7 @@ apostrophenullencode.py双重url编码tamper，好用
 
 我们这里再搞下py脚本，读下数据库密码
 
-![image-20241001192814399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001192814399.png)
+![image-20241001192814399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001192814399.png?imageMogr2/format/webp)
 
 ```c++
 import requests
@@ -562,7 +562,7 @@ print(flag)
 
 将其中username参数改为password参数可以爆破password
 
-![image-20241001193100109](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001193100109.png)
+![image-20241001193100109](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001193100109.png?imageMogr2/format/webp)
 
 
 
@@ -617,13 +617,13 @@ http://vul.ink/phpcmsv9/phpsso_server/index.php?m=phpsso&c=index&a=getapplist&ap
 说是mvc鉴权在一开始，实际上我看在进入到这个函数之前没有任何鉴权
 ```
 
-![image-20241001214804460](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214804460.png)
+![image-20241001214804460](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214804460.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20241001214821723](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214821723.png)
+![image-20241001214821723](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214821723.png?imageMogr2/format/webp)
 
 
 
@@ -631,7 +631,7 @@ http://vul.ink/phpcmsv9/phpsso_server/index.php?m=phpsso&c=index&a=getapplist&ap
 
 
 
-![image-20241001214859143](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214859143.png)
+![image-20241001214859143](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001214859143.png?imageMogr2/format/webp)
 
 
 
@@ -670,7 +670,7 @@ http://vul.ink/phpcmsv9/index.php?m=search&c=index&a=public_get_suggest_keyword&
 
 search 下index的public_get_suggest_keyword方法，这洞真有点无语
 
-![image-20241001221849288](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001221849288.png)
+![image-20241001221849288](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001221849288.png?imageMogr2/format/webp)
 
 
 
@@ -680,7 +680,7 @@ $url = "@&21asd=a!@#sdasd/////../../index.php";
 
 只会匹配/开始的路径进行读取，真是神奇。。。。
 
-![image-20241001221836861](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001221836861.png)
+![image-20241001221836861](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241001221836861.png?imageMogr2/format/webp)
 
 3.phpcmsv9前台rce
 
@@ -712,7 +712,7 @@ https://cloud.tencent.com/developer/article/1802267
 
 最后的漏洞点是用正则检测文件名是否正确，而写入用的是fileext函数写入，导致1.jpg?1.php的写入
 
-![image-20241002132255517](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132255517.png)
+![image-20241002132255517](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132255517.png?imageMogr2/format/webp)
 
 
 
@@ -722,7 +722,7 @@ https://cloud.tencent.com/developer/article/1802267
 
 
 
-![image-20241002132528986](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132528986.png)
+![image-20241002132528986](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132528986.png?imageMogr2/format/webp)
 
 
 
@@ -734,7 +734,7 @@ filename产生逻辑可爆破
 
 
 
-![image-20241002132707578](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132707578.png)
+![image-20241002132707578](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241002132707578.png?imageMogr2/format/webp)
 
 
 
@@ -752,7 +752,7 @@ filename产生逻辑可爆破
 
 #### 路由分析
 
-![image-20241003100132516](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003100132516.png)
+![image-20241003100132516](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003100132516.png?imageMogr2/format/webp)
 
 ```c++
 访问
@@ -773,7 +773,7 @@ com是model控制器，search是控制器
 
 关注
 
-![image-20241003105931369](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003105931369.png)
+![image-20241003105931369](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003105931369.png?imageMogr2/format/webp)
 
 
 
@@ -784,7 +784,7 @@ $config['sy_istemplate']!='1' || md5(md5($config['sy_safekey']).$_GET['m'])!=$_P
     现在就要看如何寻找$config['sy_safekey']
 ```
 
-![image-20241003110728338](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110728338.png)
+![image-20241003110728338](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110728338.png?imageMogr2/format/webp)
 
 
 
@@ -792,7 +792,7 @@ $config['sy_istemplate']!='1' || md5(md5($config['sy_safekey']).$_GET['m'])!=$_P
 
 
 
-![image-20241003110813292](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110813292.png)
+![image-20241003110813292](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110813292.png?imageMogr2/format/webp)
 
 
 
@@ -800,7 +800,7 @@ $config['sy_istemplate']!='1' || md5(md5($config['sy_safekey']).$_GET['m'])!=$_P
 
 
 
-![image-20241003110903852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110903852.png)
+![image-20241003110903852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003110903852.png?imageMogr2/format/webp)
 
 
 
@@ -828,7 +828,7 @@ $smarty->assign("Address",$address); 将php变量赋值到模板当中
 $smarty ->display('模板文件',缓存ID) 生成缓存
 ```
 
-![image-20241003111529406](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003111529406.png)
+![image-20241003111529406](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003111529406.png?imageMogr2/format/webp)
 
 
 
@@ -836,15 +836,15 @@ common.php是所有modle文件的基类，在创建基类对象都会调用commo
 
 
 
-![image-20241003113038990](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113038990.png)
+![image-20241003113038990](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113038990.png?imageMogr2/format/webp)
 
 
 
-![image-20241003113054548](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113054548.png)
+![image-20241003113054548](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113054548.png?imageMogr2/format/webp)
 
 
 
-![image-20241003113119914](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113119914.png)
+![image-20241003113119914](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113119914.png?imageMogr2/format/webp)
 
 
 
@@ -858,7 +858,7 @@ common.php是所有modle文件的基类，在创建基类对象都会调用commo
 
 
 
-![image-20241003113927154](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113927154.png)
+![image-20241003113927154](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003113927154.png?imageMogr2/format/webp)
 
 ```c++
 
@@ -888,7 +888,7 @@ function yun_tpl($tplarr=array()){
 
 接着寻找yuntpl yun_tpl
 
-![image-20241003114844706](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003114844706.png)
+![image-20241003114844706](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003114844706.png?imageMogr2/format/webp)
 
 
 
@@ -915,7 +915,7 @@ yun_tpl
 
 index.class.php
 
-![image-20241003134202635](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003134202635.png)
+![image-20241003134202635](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003134202635.png?imageMogr2/format/webp)
 
 
 
@@ -942,7 +942,7 @@ http://vul.ink/phpyun/company/index.php?m=index&c=index&style=1&tp=/../../admin/
 
 
 
-![image-20241003153327047](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003153327047.png)
+![image-20241003153327047](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003153327047.png?imageMogr2/format/webp)
 
 
 
@@ -950,7 +950,7 @@ http://vul.ink/phpyun/company/index.php?m=index&c=index&style=1&tp=/../../admin/
 
 
 
-![image-20241003155039650](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003155039650.png)
+![image-20241003155039650](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003155039650.png?imageMogr2/format/webp)
 
 
 
@@ -958,7 +958,7 @@ http://vul.ink/phpyun/company/index.php?m=index&c=index&style=1&tp=/../../admin/
 
 
 
-![image-20241003154941603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003154941603.png)
+![image-20241003154941603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003154941603.png?imageMogr2/format/webp)
 
 
 
@@ -981,7 +981,7 @@ echo md5(md5(72902221)."login");
 
 
 
-![image-20241003162052148](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003162052148.png)
+![image-20241003162052148](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003162052148.png?imageMogr2/format/webp)
 
 
 
@@ -1026,7 +1026,7 @@ usertype=&wxid=&username=admin'%20or%20'1'='1'union+select+1&password=admin&subm
 
 
 
-![image-20241003165328436](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165328436.png)
+![image-20241003165328436](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165328436.png?imageMogr2/format/webp)
 
 
 
@@ -1034,11 +1034,11 @@ usertype=&wxid=&username=admin'%20or%20'1'='1'union+select+1&password=admin&subm
 
 
 
-![image-20241003165422909](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165422909.png)
+![image-20241003165422909](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165422909.png?imageMogr2/format/webp)
 
 
 
-![image-20241003165556916](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165556916.png)
+![image-20241003165556916](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165556916.png?imageMogr2/format/webp)
 
 
 
@@ -1046,7 +1046,7 @@ usertype=&wxid=&username=admin'%20or%20'1'='1'union+select+1&password=admin&subm
 
 之后看看我们能否绕下正则
 
-![image-20241003165804807](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165804807.png)
+![image-20241003165804807](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003165804807.png?imageMogr2/format/webp)
 
 
 
@@ -1072,13 +1072,13 @@ dada师傅diao
 
 
 
-![image-20241003202802725](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003202802725.png)
+![image-20241003202802725](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003202802725.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20241003203802682](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003203802682.png)
+![image-20241003203802682](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003203802682.png?imageMogr2/format/webp)
 
 
 
@@ -1093,7 +1093,7 @@ SET character_set_connection=gbk,character_set_results=gbk,character_set_client=
 https://www.leavesongs.com/PENETRATION/mutibyte-sql-inject.html
 ```
 
-![image-20241003205313665](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003205313665.png)
+![image-20241003205313665](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241003205313665.png?imageMogr2/format/webp)
 
 
 
@@ -1195,7 +1195,7 @@ public function luck()
 
 定位代码位置
 
-![image-20241006104740967](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241006104740967.png)
+![image-20241006104740967](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241006104740967.png?imageMogr2/format/webp)
 
 
 
@@ -1244,13 +1244,13 @@ thinkphp很好的文章可以看看https://github.com/lu2ker/PHP-Code/
 
 
 
-![image-20241007163853346](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007163853346.png)
+![image-20241007163853346](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007163853346.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20241007164114319](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164114319.png)
+![image-20241007164114319](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164114319.png?imageMogr2/format/webp)
 
 
 
@@ -1262,11 +1262,11 @@ thinkphp很好的文章可以看看https://github.com/lu2ker/PHP-Code/
 
 
 
-![image-20241007164347316](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164347316.png)
+![image-20241007164347316](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164347316.png?imageMogr2/format/webp)
 
 
 
-![image-20241007164155439](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164155439.png)
+![image-20241007164155439](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164155439.png?imageMogr2/format/webp)
 
 
 
@@ -1283,7 +1283,7 @@ class_exists
 
 
 
-![image-20241007164521323](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164521323.png)
+![image-20241007164521323](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164521323.png?imageMogr2/format/webp)
 
 
 
@@ -1293,7 +1293,7 @@ class_exists
 
 找到think\App 的invokeFunction方法
 
-![image-20241007164859068](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164859068.png)
+![image-20241007164859068](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007164859068.png?imageMogr2/format/webp)
 
 
 
@@ -1307,7 +1307,7 @@ class_exists
 http://vul.ink/tp51/index.php?s=/api/think\App/invokeFunction
 ```
 
-![image-20241007165123780](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007165123780.png)
+![image-20241007165123780](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007165123780.png?imageMogr2/format/webp)
 
 
 
@@ -1345,7 +1345,7 @@ http://vul.ink/tp51/index.php?s=/index/think\App/invokeFunction&function=system&
 
 回显
 
-![image-20241007170917733](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007170917733.png)
+![image-20241007170917733](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007170917733.png?imageMogr2/format/webp)
 
 必须要是数组
 
@@ -1357,13 +1357,13 @@ http://vul.ink/tp51/index.php?s=/index/think\App/invokeFunction&function=system&
 http://vul.ink/tp51/index.php?s=/index/think\App/invokeFunction&function=system&vars[0]=id
 ```
 
-![image-20241007173251086](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007173251086.png)
+![image-20241007173251086](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007173251086.png?imageMogr2/format/webp)
 
 代码审计得到
 
 
 
-![image-20241007173351150](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007173351150.png)
+![image-20241007173351150](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007173351150.png?imageMogr2/format/webp)
 
 
 
@@ -1617,7 +1617,7 @@ http://vul.ink/tp51/index.php?s=/index/think\App/invokeFunction&function=call_us
         
 ```
 
-![image-20241007223009951](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007223009951.png)
+![image-20241007223009951](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007223009951.png?imageMogr2/format/webp)
 
 
 
@@ -1670,7 +1670,7 @@ $sessID, $sessData, 0, $this->config['expire']);
 
 哎，看了下代码发现是我太傻逼了
 
-![image-20241008105431165](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008105431165.png)
+![image-20241008105431165](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008105431165.png?imageMogr2/format/webp)
 
 output在设置属性之后又被我创建了一次，等于之前对象的属性又变成初始的了。。。犯了好多不细心的错误
 
@@ -1711,7 +1711,7 @@ public function index()
 
 
 
-![image-20241008105959954](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008105959954.png)
+![image-20241008105959954](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008105959954.png?imageMogr2/format/webp)
 
 
 
@@ -1720,7 +1720,7 @@ set方法的$name可控
     
 ```
 
-![image-20241008113052575](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008113052575.png)
+![image-20241008113052575](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008113052575.png?imageMogr2/format/webp)
 
 
 
@@ -1728,7 +1728,7 @@ filename拼接了类属性，文件名部分可控，
 
 
 
-![image-20241008113127522](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008113127522.png)
+![image-20241008113127522](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008113127522.png?imageMogr2/format/webp)
 
 
 
@@ -1738,7 +1738,7 @@ setTagItem函数调用set函数又将文件名作为内容写入，第二次调�
 
 抽象类点一下这个找子类
 
-![image-20241007210812023](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007210812023.png)
+![image-20241007210812023](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241007210812023.png?imageMogr2/format/webp)
 
 
 
@@ -1803,7 +1803,7 @@ wa
 
 
 
-![image-20241008222014464](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008222014464.png)
+![image-20241008222014464](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008222014464.png?imageMogr2/format/webp)
 
 
 
@@ -1815,7 +1815,7 @@ wa
 
 admin.php
 
-![image-20241008222437599](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008222437599.png)
+![image-20241008222437599](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008222437599.png?imageMogr2/format/webp)
 
 ```c++
 这里出现第一个问题，实战上后台文件名管理员是基本上会修改的，我们除了看越权再看看能不能拿到后台路径
@@ -1825,7 +1825,7 @@ admin.php
 
 
 
-![image-20241008223314547](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223314547.png)
+![image-20241008223314547](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223314547.png?imageMogr2/format/webp)
 
 
 
@@ -1833,17 +1833,17 @@ common.inc.php配置了对get以及post数据进行转义
 
 
 
-![image-20241008223558049](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223558049.png)
+![image-20241008223558049](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223558049.png?imageMogr2/format/webp)
 
 
 
 查看文件其实这里还是有mvc的，需要到common.inc.php定义了in_destoon才可以访问
 
-![image-20241008223902041](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223902041.png)
+![image-20241008223902041](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008223902041.png?imageMogr2/format/webp)
 
 之后的变量似乎都能变量覆盖，但是好像没什么用，因为这里写入的变量后门出现的变量都一定会初始值吧
 
-![image-20241008224549821](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008224549821.png)
+![image-20241008224549821](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008224549821.png?imageMogr2/format/webp)
 
 发现还是能去覆盖的，主要就是去找这种没用set的值，一般都会用isset去判断
 
@@ -1855,7 +1855,7 @@ common.inc.php配置了对get以及post数据进行转义
 
 
 
-![image-20241008224252066](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008224252066.png)
+![image-20241008224252066](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008224252066.png?imageMogr2/format/webp)
 
 
 
@@ -1889,7 +1889,7 @@ get_cookie
 
 
 
-![image-20241008230911808](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008230911808.png)
+![image-20241008230911808](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241008230911808.png?imageMogr2/format/webp)
 
 
 
@@ -1903,9 +1903,9 @@ get_cookie
 
 
 
-![image-20241009102151533](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009102151533.png)
+![image-20241009102151533](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009102151533.png?imageMogr2/format/webp)
 
-![image-20241009102348236](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009102348236.png)
+![image-20241009102348236](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009102348236.png?imageMogr2/format/webp)
 
 
 
@@ -1917,7 +1917,7 @@ get_cookie
 
 #### 1.前台有条件的host参数导致的sql注入
 
-![image-20241009105935368](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009105935368.png)
+![image-20241009105935368](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009105935368.png?imageMogr2/format/webp)
 
 
 
@@ -1925,7 +1925,7 @@ get_cookie
 
 
 
-![image-20241009110129919](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009110129919.png)
+![image-20241009110129919](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009110129919.png?imageMogr2/format/webp)
 
 
 
@@ -1951,7 +1951,7 @@ $host = "'||sleep(2)||'",我本地环境有点问题，这里直接复制，实�
 
 
 
-![image-20241009112039132](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009112039132.png)
+![image-20241009112039132](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009112039132.png?imageMogr2/format/webp)
 
 
 
@@ -1961,7 +1961,7 @@ $host = "'||sleep(2)||'",我本地环境有点问题，这里直接复制，实�
 
 
 
-![image-20241009110731588](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009110731588.png)
+![image-20241009110731588](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009110731588.png?imageMogr2/format/webp)
 
 
 
@@ -1973,7 +1973,7 @@ $host = "'||sleep(2)||'",我本地环境有点问题，这里直接复制，实�
 
 
 
-![image-20241009222129852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009222129852.png)
+![image-20241009222129852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241009222129852.png?imageMogr2/format/webp)
 
 有一处以为可以利用parse_str特性url编码变量进行变量覆盖漏洞了，可惜这里提取把%替换为##,但是也不失学习了一种防御修复手段呢qvq
 
@@ -1987,17 +1987,17 @@ common.inc.php中会拦截路由中的
 , < " '
 ```
 
-![image-20241010111051571](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111051571.png)
+![image-20241010111051571](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111051571.png?imageMogr2/format/webp)
 
 
 
 但是这里仅仅只是会取到get方式，并且程序中其实$_GET和post传参都是可以正常使用，所以后续考虑注入全部用post传参。
 
-![image-20241010111215219](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111215219.png)
+![image-20241010111215219](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111215219.png?imageMogr2/format/webp)
 
 
 
-​	![image-20241010111202005](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111202005.png)
+​	![image-20241010111202005](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010111202005.png?imageMogr2/format/webp)
 
 
 
@@ -2046,13 +2046,13 @@ gb2312
     
 ```
 
-![image-20241010153331973](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010153331973.png)
+![image-20241010153331973](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010153331973.png?imageMogr2/format/webp)
 
 
 
 复制下来的就是utf-8编码的，可以转为
 
-![image-20241010153420557](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010153420557.png)
+![image-20241010153420557](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010153420557.png?imageMogr2/format/webp)
 
 
 
@@ -2155,7 +2155,7 @@ else
 
 ```
 
-![image-20241010231439250](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010231439250.png)
+![image-20241010231439250](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010231439250.png?imageMogr2/format/webp)
 
 
 
@@ -2163,7 +2163,7 @@ else
 
 
 
-![image-20241010231527496](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010231527496.png)
+![image-20241010231527496](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241010231527496-redacted.png?imageMogr2/format/webp)
 
 
 
@@ -2226,7 +2226,7 @@ GIF898a 绕getimagesize
 
 
 
-![image-20241012201219190](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012201219190.png)
+![image-20241012201219190](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012201219190.png?imageMogr2/format/webp)
 
 
 
@@ -2242,7 +2242,7 @@ GIF898a 绕getimagesize
 search.php拼接进数据库，观察$keyword流转
 ```
 
-![image-20241012210548236](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012210548236.png)
+![image-20241012210548236](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012210548236.png?imageMogr2/format/webp)
 
 
 
@@ -2306,7 +2306,7 @@ kw=%25%32%35%25%32%37%25%37%63%25%37%63%25%36%35%25%37%38%25%37%30%25%32%38%25%3
 
 
 
-![image-20241012211335602](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012211335602.png)
+![image-20241012211335602](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012211335602.png?imageMogr2/format/webp)
 
 
 
@@ -2314,7 +2314,7 @@ kw=%25%32%35%25%32%37%25%37%63%25%37%63%25%36%35%25%37%38%25%37%30%25%32%38%25%3
 
 
 
-![image-20241012212419504](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012212419504.png)
+![image-20241012212419504](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012212419504.png?imageMogr2/format/webp)
 
 这里其实sleep（1）不会执行可以考虑构造子查询注入
 
@@ -2328,7 +2328,7 @@ kw=%25%32%35%25%32%37%25%37%63%25%37%63%25%36%35%25%37%38%25%37%30%25%32%38%25%3
 (select 1 from (select sleep(5))x)
 ```
 
-![image-20241012212709831](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012212709831.png)
+![image-20241012212709831](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241012212709831.png?imageMogr2/format/webp)
 
 这样就可以注入了，但是搜索字符有30的限制，所以不考虑这个了,但是我实战搜索了下，实际上还是有站点会把提示词搞多点的
 
@@ -2426,11 +2426,11 @@ adacms/north/ {
 
 ```
 
-![image-20241020144949318](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020144949318.png)
+![image-20241020144949318](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020144949318.png?imageMogr2/format/webp)
 
 
 
-![image-20241020144955481](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020144955481.png)
+![image-20241020144955481](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020144955481.png?imageMogr2/format/webp)
 
 
 
@@ -2440,7 +2440,7 @@ ps -aux|grep 3177
 
 
 
-![image-20241020145038012](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020145038012.png)
+![image-20241020145038012](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020145038012.png?imageMogr2/format/webp)
 
 
 
@@ -2571,7 +2571,7 @@ fcmit.cc
 
 
 
-![image-20241020145927836](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020145927836.png)
+![image-20241020145927836](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241020145927836.png?imageMogr2/format/webp)
 
 
 
@@ -2587,7 +2587,7 @@ fcmit.cc
 
 ### day11
 
-![image-20240924225059962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240924225059962.png)
+![image-20240924225059962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240924225059962.png?imageMogr2/format/webp)
 
 
 
@@ -2603,7 +2603,7 @@ php可反序列化类型有String,Integer,Boolean,Null,Array,Object
 
 
 
-![image-20240924225204585](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240924225204585.png)
+![image-20240924225204585](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240924225204585.png?imageMogr2/format/webp)
 
 
 
@@ -2633,7 +2633,7 @@ __invoke() //当脚本尝试将对象调用为函数时触发
 
 
 
-![image-20240925122455512](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925122455512.png)
+![image-20240925122455512](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925122455512.png?imageMogr2/format/webp)
 
 ```c++
 字符串拼接，echo 等等输出对象名时候会把对象当作字符串，触发__toString
@@ -2645,7 +2645,7 @@ __invoke() //当脚本尝试将对象调用为函数时触发
 _get() 触发qing
 ```
 
-![image-20240925122936843](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925122936843.png)
+![image-20240925122936843](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240925122936843.png?imageMogr2/format/webp)
 
 
 

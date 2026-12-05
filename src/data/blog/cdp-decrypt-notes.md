@@ -40,7 +40,7 @@ http://127.0.0.1:3000/json
 
 返回如下结果说明google浏览器远程调用功能开启成功
 
-![image-20250505182320584](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505182320584.png)
+![image-20250505182320584](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505182320584.png?imageMogr2/format/webp)
 
 之后在
 
@@ -56,17 +56,17 @@ http://127.0.0.1:3000/json
 
 首先打开google浏览器的调试界面
 
-![image-20261205215913219](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215913219.png)
+![image-20261205215913219](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215913219.png?imageMogr2/format/webp)
 
 不要勾选这个
 
-![image-20250505182720084](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505182720084.png)
+![image-20250505182720084](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505182720084.png?imageMogr2/format/webp)
 
 
 
 勾选
 
-![image-20261205215129490](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215129490.png)
+![image-20261205215129490](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215129490.png?imageMogr2/format/webp)
 
 然后关闭调试器即可
 
@@ -82,7 +82,7 @@ https://xxx/index.html#/
 
 
 
-![image-20261205215151438](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215151438.png)
+![image-20261205215151438](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215151438.png?imageMogr2/format/webp)
 
 
 
@@ -90,13 +90,13 @@ https://xxx/index.html#/
 
 
 
-![image-20261205215223026](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215223026.png)
+![image-20261205215223026](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215223026.png?imageMogr2/format/webp)
 
 
 
 打开google浏览器调试界面 全局搜索Signature
 
-![image-20261205215304760](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215304760.png)
+![image-20261205215304760](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215304760.png?imageMogr2/format/webp)
 
 
 
@@ -104,13 +104,13 @@ https://xxx/index.html#/
 
 
 
-![image-20261205215314468](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215314468.png)
+![image-20261205215314468](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215314468.png?imageMogr2/format/webp)
 
 
 
 发现生成sign的位置，打端点，之后再次点击重置按钮，会在这里停下
 
-![image-20261205215419648](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215419648.png)
+![image-20261205215419648](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215419648.png?imageMogr2/format/webp)
 
 
 
@@ -120,7 +120,7 @@ https://xxx/index.html#/
 (0,i.default)(_).toString().toUpperCase()
 ```
 
-![image-20261205215454367](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215454367.png)
+![image-20261205215454367](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215454367.png?imageMogr2/format/webp)
 
 
 
@@ -128,7 +128,7 @@ https://xxx/index.html#/
 
 而传入参数_
 
-![image-20261205215508143](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215508143.png)
+![image-20261205215508143](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215508143.png?imageMogr2/format/webp)
 
 就说我们数据包里面的内容
 
@@ -136,9 +136,9 @@ https://xxx/index.html#/
 
 点击这三个点
 
-![image-20261205215531734](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215531734.png)
+![image-20261205215531734](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215531734.png?imageMogr2/format/webp)
 
-![image-20261205215552136](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215552136.png)
+![image-20261205215552136](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215552136.png?imageMogr2/format/webp)
 
 
 
@@ -150,7 +150,7 @@ https://xxx/index.html#/
 
 
 
-![image-20261205215608955](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215608955.png)
+![image-20261205215608955](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215608955.png?imageMogr2/format/webp)
 
 然后在协议监视器过滤搜索
 
@@ -158,7 +158,7 @@ D1FB556D487A569C7F5181597A02FE1B
 
 查看请求
 
-![image-20261205215627304](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215627304.png)
+![image-20261205215627304](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215627304.png?imageMogr2/format/webp)
 
 
 
@@ -185,7 +185,7 @@ http://127.0.0.1:3000/json
 
 
 
-![image-20261205215710497](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215710497.png)
+![image-20261205215710497](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215710497.png?imageMogr2/format/webp)
 
 
 
@@ -363,7 +363,7 @@ if __name__ == '__main__':
     app.run(host="0.0.0.0", port=8888)
 ```
 
-![image-20250505183259133](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505183259133.png)
+![image-20250505183259133](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250505183259133.png?imageMogr2/format/webp)
 
 修改这两个值即可，expression就是调试要执行的代码，这里我已经修改了
 
@@ -391,7 +391,7 @@ http://127.0.0.1:8888/decode
 
 
 
-![image-20261205215745187](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215745187.png)
+![image-20261205215745187](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215745187.png?imageMogr2/format/webp)
 
 点击加密就可以看到生成的sign
 
@@ -399,7 +399,7 @@ http://127.0.0.1:8888/decode
 
 然后平时要修改数据包，你就先把数据包发在repeater
 
-![image-20261205215802568](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215802568.png)
+![image-20261205215802568](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215802568.png?imageMogr2/format/webp)
 
 然后点击保存配置即可
 
@@ -407,10 +407,10 @@ http://127.0.0.1:8888/decode
 
 
 
-![image-20261205215814854](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215814854.png)
+![image-20261205215814854](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215814854.png?imageMogr2/format/webp)
 
 开着的时候就可以实现sign自动修改
 
 
 
-![image-20261205215840228](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215840228.png)
+![image-20261205215840228](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205215840228.png?imageMogr2/format/webp)

@@ -116,7 +116,10 @@ const showGrain = SITE.backdropEffects.grain;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="canonical" href={canonicalURL} />
     <meta name="generator" content={Astro.generator} />
 
@@ -242,6 +245,44 @@ const showGrain = SITE.backdropEffects.grain;
     </script>
   </head>
   <body>
+    <!-- Navigation progress bar (shown while ClientRouter fetches the next page) -->
+    <div
+      id="nav-progress"
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-x-0 top-0 z-[70] h-0.5 origin-left scale-x-0 bg-accent opacity-0"
+    ></div>
+    <script is:inline>
+      (() => {
+        if (window.__navProgressInit) return;
+        window.__navProgressInit = true;
+
+        const getBar = () => document.getElementById("nav-progress");
+
+        const start = () => {
+          const bar = getBar();
+          if (!bar) return;
+          bar.style.transition =
+            "transform 200ms ease-out, opacity 150ms ease-out";
+          bar.style.opacity = "1";
+          bar.style.transform = "scaleX(0.15)";
+        };
+
+        const finish = () => {
+          const bar = getBar();
+          if (!bar || bar.style.opacity !== "1") return;
+          bar.style.transform = "scaleX(1)";
+          window.setTimeout(() => {
+            bar.style.opacity = "0";
+            bar.style.transform = "scaleX(0)";
+          }, 180);
+        };
+
+        document.addEventListener("astro:before-preparation", start);
+        document.addEventListener("astro:before-swap", finish);
+        document.addEventListener("astro:page-load", finish);
+      })();
+    </script>
+
     <!-- Global decorative backdrop (grid, glow, cursor glow, noise) -->
     <div class="site-backdrop pointer-events-none" aria-hidden="true" transition:persist>
       <div class="site-grid"></div>

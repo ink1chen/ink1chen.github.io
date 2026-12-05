@@ -14,11 +14,11 @@ hideEditPost: true
 
 ### go的优势
 
-![image-20250126184027316](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184027316.png)
+![image-20250126184027316](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184027316.png?imageMogr2/format/webp)
 
 ### 变量
 
-![image-20250126184622456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184622456.png)
+![image-20250126184622456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184622456.png?imageMogr2/format/webp)
 
 ```c++
 go mod init hello
@@ -26,7 +26,7 @@ go mod init hello
 
 创建go.mod初始化项目配置
 
-![image-20250126184656859](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184656859.png)
+![image-20250126184656859](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126184656859.png?imageMogr2/format/webp)
 
 标准格式
 
@@ -35,13 +35,13 @@ var 变量名 数据类型
 var age int
 ```
 
-![image-20250126185105151](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185105151.png)
+![image-20250126185105151](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185105151.png?imageMogr2/format/webp)
 
- ![image-20250126185416638](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185416638.png)
+ ![image-20250126185416638](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185416638.png?imageMogr2/format/webp)
 
 **变量声明之后系统会自动赋予类型的零值**
 
-![image-20250126185605137](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185605137.png)
+![image-20250126185605137](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126185605137.png?imageMogr2/format/webp)
 
  不指明变量类型
 
@@ -65,7 +65,7 @@ func main() {
 
 ```
 
-![image-20250126202811019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126202811019.png)
+![image-20250126202811019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126202811019.png?imageMogr2/format/webp)
 
 批量定义变量
 
@@ -87,7 +87,7 @@ func main() {
 
 ```
 
-![image-20250126203016295](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203016295.png)
+![image-20250126203016295](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203016295.png?imageMogr2/format/webp)
 
 简短格式
 
@@ -97,9 +97,9 @@ i := 1
 
 只能定义在函数内部，定义在函数内部的局部变量必须要被使用
 
-![image-20250126203357553](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203357553.png)
+![image-20250126203357553](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203357553.png?imageMogr2/format/webp)
 
-![image-20250126203455344](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203455344.png)
+![image-20250126203455344](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126203455344.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -158,7 +158,7 @@ func main() {
 
 ```
 
-![image-20250126204212356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126204212356.png)
+![image-20250126204212356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126204212356.png?imageMogr2/format/webp)
 
 a b交换
 
@@ -211,7 +211,7 @@ func main() {
 
 ```
 
-![image-20250126205238706](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205238706.png)
+![image-20250126205238706](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205238706.png?imageMogr2/format/webp)
 
 ```c++
 _ := 1 不允许
@@ -219,19 +219,19 @@ _ := 1 不允许
 
 
 
-![image-20250126205435413](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205435413.png)
+![image-20250126205435413](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205435413.png?imageMogr2/format/webp)
 
-​	![image-20250126205520499](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205520499.png)
-
-
-
-![image-20250126205626792](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205626792.png)
-
-![image-20250126205746310](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205746310.png)
+​	![image-20250126205520499](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205520499.png?imageMogr2/format/webp)
 
 
 
-![image-20250126205838292](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205838292.png)
+![image-20250126205626792](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205626792.png?imageMogr2/format/webp)
+
+![image-20250126205746310](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205746310.png?imageMogr2/format/webp)
+
+
+
+![image-20250126205838292](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126205838292.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -257,13 +257,13 @@ func sum(a int, b int) int { // 简写 func sum2(a,b int) int {
 
 整型
 
-![image-20250126210217621](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210217621.png)
+![image-20250126210217621](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210217621.png?imageMogr2/format/webp)
 
-![image-20250126210349769](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210349769.png)
+![image-20250126210349769](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210349769.png?imageMogr2/format/webp)
 
 浮点型
 
-![image-20250126210450450](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210450450.png)
+![image-20250126210450450](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126210450450.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -279,9 +279,9 @@ func main() {
 
 ```
 
-![image-20250126211226262](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211226262.png)
+![image-20250126211226262](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211226262.png?imageMogr2/format/webp)
 
-![image-20250126211234984](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211234984.png)
+![image-20250126211234984](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211234984.png?imageMogr2/format/webp)
 
 ```
 package main
@@ -294,11 +294,11 @@ func main() {
 }
 ```
 
-![image-20250126211513611](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211513611.png)
+![image-20250126211513611](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211513611.png?imageMogr2/format/webp)
 
-![image-20250126211601171](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211601171.png)
+![image-20250126211601171](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211601171.png?imageMogr2/format/webp)
 
-![image-20250126211556816](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211556816.png)
+![image-20250126211556816](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211556816.png?imageMogr2/format/webp)
 
 布尔型
 
@@ -306,19 +306,19 @@ func main() {
 var isMine bool
 ```
 
-![image-20250126211724328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211724328.png)
+![image-20250126211724328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211724328.png?imageMogr2/format/webp)
 
-![image-20250126211806141](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211806141.png)
+![image-20250126211806141](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211806141.png?imageMogr2/format/webp)
 
-![image-20250126211911474](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211911474.png)
+![image-20250126211911474](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211911474.png?imageMogr2/format/webp)
 
-![image-20250126211919538](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211919538.png)
+![image-20250126211919538](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126211919538.png?imageMogr2/format/webp)
 
 字符型
 
-![image-20250126212229348](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212229348.png)
+![image-20250126212229348](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212229348.png?imageMogr2/format/webp)
 
-![image-20250126212328615](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212328615.png)
+![image-20250126212328615](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212328615.png?imageMogr2/format/webp)
 
 ​	
 
@@ -338,11 +338,11 @@ func main() {
 
 ```
 
-![image-20250126212521618](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212521618.png)
+![image-20250126212521618](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212521618.png?imageMogr2/format/webp)
 
 byte本身就是uint8，直接输出就是数字
 
-![image-20250126212721409](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212721409.png)
+![image-20250126212721409](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212721409.png?imageMogr2/format/webp)
 
 
 
@@ -365,9 +365,9 @@ func main() {
 
 ```
 
-![image-20250126212817456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212817456.png)
+![image-20250126212817456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212817456.png?imageMogr2/format/webp)
 
-![image-20250126212852632](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212852632.png)
+![image-20250126212852632](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126212852632.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -391,13 +391,13 @@ func main() {
 
 ```
 
-![image-20250126213026891](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213026891.png)
+![image-20250126213026891](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213026891.png?imageMogr2/format/webp)
 
 字符串
 
-![image-20250126213651509](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213651509.png)
+![image-20250126213651509](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213651509.png?imageMogr2/format/webp)
 
-![image-20250126213806268](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213806268.png)
+![image-20250126213806268](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213806268.png?imageMogr2/format/webp)
 
 ```
 package main
@@ -413,9 +413,9 @@ llo`
 }
 ```
 
-![image-20250126214007696](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126214007696.png)
+![image-20250126214007696](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126214007696.png?imageMogr2/format/webp)
 
-![image-20250126213956266](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213956266.png)
+![image-20250126213956266](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126213956266.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -429,21 +429,21 @@ func main() {
 
 ```
 
-![Snipaste_2025-01-26_21-41-55](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/Snipaste_2025-01-26_21-41-55.png)
+![Snipaste_2025-01-26_21-41-55](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/Snipaste_2025-01-26_21-41-55.png?imageMogr2/format/webp)
 
 ```c++
 一个字母符号占用1个字节，一个汉字占用3个字节
 ```
 
-![image-20250126214851679](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126214851679.png)
+![image-20250126214851679](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126214851679.png?imageMogr2/format/webp)
 
 ```c++
 len(mystring)
 ```
 
-![image-20250126215002722](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215002722.png)
+![image-20250126215002722](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215002722.png?imageMogr2/format/webp)
 
-![image-20250126215441559](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215441559.png)
+![image-20250126215441559](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215441559.png?imageMogr2/format/webp)
 
 这里获取的只是“码”字的第一个字节
 
@@ -465,17 +465,17 @@ func main() {
 
 ```
 
-![image-20250126215714415](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215714415.png)
+![image-20250126215714415](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215714415.png?imageMogr2/format/webp)
 
-![image-20250126215737198](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215737198.png)
+![image-20250126215737198](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215737198.png?imageMogr2/format/webp)
 
 前者获取的是字节长度，后者就是看到的一个就是一个字符
 
-![image-20250126215958378](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215958378.png)
+![image-20250126215958378](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126215958378.png?imageMogr2/format/webp)
 
 性能效率高些
 
-![image-20250126220131788](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126220131788.png)
+![image-20250126220131788](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126220131788.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -496,7 +496,7 @@ func main() {
 
 ```
 
-![image-20250126221033944](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126221033944.png)
+![image-20250126221033944](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250126221033944.png?imageMogr2/format/webp)
 
 
 
@@ -533,7 +533,7 @@ func main() {
 
 遍历
 
-![image-20250127111406253](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127111406253.png)
+![image-20250127111406253](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127111406253.png?imageMogr2/format/webp)
 
 
 
@@ -613,7 +613,7 @@ Index: 3, Character: l
 Index: 4, Character: o
 ```
 
-![image-20250127113008212](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113008212.png)
+![image-20250127113008212](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113008212.png?imageMogr2/format/webp)
 
 ​	
 
@@ -633,15 +633,15 @@ func main() {
 }
 ```
 
-![image-20250127112716866](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127112716866.png)
+![image-20250127112716866](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127112716866.png?imageMogr2/format/webp)
 
 字符串查找
 
-![image-20250127113113328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113113328.png)
+![image-20250127113113328](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113113328.png?imageMogr2/format/webp)
 
 
 
-![image-20250127113337036](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113337036.png)
+![image-20250127113337036](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113337036.png?imageMogr2/format/webp)
 
 
 
@@ -667,7 +667,7 @@ func main() {
 
 ```
 
-![image-20250127113848196](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113848196.png)
+![image-20250127113848196](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127113848196.png?imageMogr2/format/webp)
 
 比较麻烦的是这里的索引是实际字符的字节位数即一个汉字占三个字节，一个字母英文符号占1个字节
 
@@ -677,19 +677,19 @@ func main() {
 
 类型转换
 
-![image-20250127114044260](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114044260.png)
+![image-20250127114044260](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114044260.png?imageMogr2/format/webp)
 
-![image-20250127114152763](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114152763.png)
+![image-20250127114152763](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114152763.png?imageMogr2/format/webp)
 
-![image-20250127114341631](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114341631.png)
+![image-20250127114341631](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114341631.png?imageMogr2/format/webp)
 
-![image-20250127114358961](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114358961.png)
+![image-20250127114358961](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114358961.png?imageMogr2/format/webp)
 
-![image-20250127114608888](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114608888.png)
+![image-20250127114608888](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114608888.png?imageMogr2/format/webp)
 
 
 
-![image-20250127114643097](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114643097.png)
+![image-20250127114643097](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127114643097.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -715,9 +715,9 @@ func main() {
 
 常量
 
-![image-20250127122236993](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122236993.png)
+![image-20250127122236993](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122236993.png?imageMogr2/format/webp)
 
-![image-20250127122304964](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122304964.png)
+![image-20250127122304964](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122304964.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -733,19 +733,19 @@ func main() {
 
 ```
 
-![image-20250127122409946](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122409946.png)
+![image-20250127122409946](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122409946.png?imageMogr2/format/webp)
 
-![image-20250127122425373](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122425373.png)
+![image-20250127122425373](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122425373.png?imageMogr2/format/webp)
 
 iota常量生成器
 
 
 
-![image-20250127122532603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122532603.png)
+![image-20250127122532603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122532603.png?imageMogr2/format/webp)
 
 
 
-![image-20250127122547056](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122547056.png)
+![image-20250127122547056](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122547056.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -763,15 +763,15 @@ func main() {
 
 ```
 
-![image-20250127122635322](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122635322.png)
+![image-20250127122635322](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122635322.png?imageMogr2/format/webp)
 
 指针
 
-![image-20250127122826082](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122826082.png)
+![image-20250127122826082](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122826082.png?imageMogr2/format/webp)
 
-![image-20250127122933142](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122933142.png)
+![image-20250127122933142](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127122933142.png?imageMogr2/format/webp)
 
-![image-20250127123012733](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123012733.png)
+![image-20250127123012733](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123012733.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -786,7 +786,7 @@ func main() {
 
 ```
 
-​	![image-20250127123314765](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123314765.png)
+​	![image-20250127123314765](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123314765.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -807,7 +807,7 @@ func editvaluefake(ptr int)  { // 仅仅会修改函数内部局部变量的值
 
 ```
 
-![image-20250127123557687](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123557687.png)
+![image-20250127123557687](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127123557687.png?imageMogr2/format/webp)
 
 ```
 package main
@@ -844,23 +844,23 @@ func main() {
 
 ```
 
-![image-20250127124314777](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124314777.png)
+![image-20250127124314777](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124314777.png?imageMogr2/format/webp)
 
 变量的声明周期
 
 
 
-![image-20250127124354834](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124354834.png)
+![image-20250127124354834](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124354834.png?imageMogr2/format/webp)
 
-![image-20250127124722496](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124722496.png)
+![image-20250127124722496](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124722496.png?imageMogr2/format/webp)
 
-![image-20250127124753793](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124753793.png)
+![image-20250127124753793](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124753793.png?imageMogr2/format/webp)
 
 类型别名
 
-![image-20250127124850072](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124850072.png)
+![image-20250127124850072](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127124850072.png?imageMogr2/format/webp)
 
-![image-20250127130055507](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130055507.png)
+![image-20250127130055507](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130055507.png?imageMogr2/format/webp)
 
 前者是类型定义是一个新的类型
 
@@ -880,25 +880,25 @@ func main() {
 
 关键字和标识符
 
-![image-20250127130226941](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130226941.png)
+![image-20250127130226941](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130226941.png?imageMogr2/format/webp)
 
-![image-20250127130253827](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130253827.png)
+![image-20250127130253827](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130253827.png?imageMogr2/format/webp)
 
-![image-20250127130303611](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130303611.png)
+![image-20250127130303611](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130303611.png?imageMogr2/format/webp)
 
-![image-20250127130332182](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130332182.png)
+![image-20250127130332182](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130332182.png?imageMogr2/format/webp)
 
 运算符优先级
 
-![image-20250127130400771](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130400771.png)
+![image-20250127130400771](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130400771.png?imageMogr2/format/webp)
 
-![image-20250127130412755](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130412755.png)
+![image-20250127130412755](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130412755.png?imageMogr2/format/webp)
 
-![image-20250127130434811](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130434811.png)
+![image-20250127130434811](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130434811.png?imageMogr2/format/webp)
 
 字符串与其他数据类型的转换
 
-![image-20250127130552314](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130552314.png)
+![image-20250127130552314](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130552314.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -919,7 +919,7 @@ func main() {
 
 ```
 
-![image-20250127130806386](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130806386.png)
+![image-20250127130806386](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127130806386.png?imageMogr2/format/webp)
 
 
 
@@ -943,7 +943,7 @@ func main() {
 }
 ```
 
-![image-20250127131024540](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127131024540.png)
+![image-20250127131024540](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127131024540.png?imageMogr2/format/webp)
 
 
 
@@ -965,7 +965,7 @@ func main() {
 
 ```
 
-![image-20250127131118022](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127131118022.png)
+![image-20250127131118022](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127131118022.png?imageMogr2/format/webp)
 
 ​	
 
@@ -986,7 +986,7 @@ func main() {
 
 ```
 
-![image-20250127132048017](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127132048017.png)
+![image-20250127132048017](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127132048017.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1007,7 +1007,7 @@ func main() {
 
 ```
 
-![image-20250127155312532](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155312532.png)
+![image-20250127155312532](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155312532.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1031,17 +1031,17 @@ func main() {
 
 数组
 
-![image-20250127155616665](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155616665.png)
+![image-20250127155616665](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155616665.png?imageMogr2/format/webp)
 
 ```c++
 var 数组变量名 []Type
 ```
 
-![image-20250127155758819](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155758819.png)
+![image-20250127155758819](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155758819.png?imageMogr2/format/webp)
 
 数组取值
 
-![image-20250127155805210](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155805210.png)
+![image-20250127155805210](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127155805210.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1062,25 +1062,25 @@ func main() {
 
 数组初始化
 
-![image-20250127160238769](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160238769.png)
+![image-20250127160238769](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160238769.png?imageMogr2/format/webp)
 
-![image-20250127160308081](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160308081.png)
+![image-20250127160308081](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160308081.png?imageMogr2/format/webp)
 
-![image-20250127160445319](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160445319.png)
+![image-20250127160445319](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160445319.png?imageMogr2/format/webp)
 
 ```c++
 arr := [3]int{2:3} 索引为2的数字初始化为3，其余的不管就是0
 ```
 
-![image-20250127160941019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160941019.png)
+![image-20250127160941019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127160941019.png?imageMogr2/format/webp)
 
 多维数组
 
-![image-20250127162044775](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162044775.png)
+![image-20250127162044775](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162044775.png?imageMogr2/format/webp)
 
 取值
 
-![image-20250127162144104](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162144104.png)
+![image-20250127162144104](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162144104.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1097,7 +1097,7 @@ func main() {
 
 ```
 
-![image-20250127162340949](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162340949.png)
+![image-20250127162340949](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162340949.png?imageMogr2/format/webp)
 
 赋值
 
@@ -1109,13 +1109,13 @@ func main() {
 
 类型大小相同的数组可以直接通过变量名相互赋值
 
-![image-20250127162437500](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162437500.png)
+![image-20250127162437500](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127162437500.png?imageMogr2/format/webp)
 
 ### 切片
 
 
 
-![image-20250127172310506](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172310506.png)
+![image-20250127172310506](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172310506.png?imageMogr2/format/webp)
 
 
 
@@ -1136,21 +1136,21 @@ func main() {
 
 ```
 
-![image-20250127172458498](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172458498.png)
+![image-20250127172458498](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172458498.png?imageMogr2/format/webp)
 
-![image-20250127172941347](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172941347.png)
+![image-20250127172941347](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127172941347.png?imageMogr2/format/webp)
 
-![image-20250127173131301](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173131301.png)
+![image-20250127173131301](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173131301.png?imageMogr2/format/webp)
 
 直接声明新的切片
 
-![image-20250127173237933](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173237933.png)
+![image-20250127173237933](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173237933.png?imageMogr2/format/webp)
 
 
 
-![image-20250127173423271](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173423271.png)
+![image-20250127173423271](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173423271.png?imageMogr2/format/webp)
 
-![image-20250127173507820](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173507820.png)
+![image-20250127173507820](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127173507820.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1168,7 +1168,7 @@ func main() {
 
 动态创建切片
 
-![image-20250127174138662](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127174138662.png)
+![image-20250127174138662](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127174138662.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1187,7 +1187,7 @@ func main() {
 
 ```
 
-![image-20250127174635245](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127174635245.png)
+![image-20250127174635245](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127174635245.png?imageMogr2/format/webp)
 
 
 
@@ -1213,9 +1213,9 @@ func main() {
 
 切片复制
 
-![image-20250127183815995](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127183815995.png)
+![image-20250127183815995](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250127183815995.png?imageMogr2/format/webp)
 
-![image-20250128094438350](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128094438350.png)
+![image-20250128094438350](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128094438350.png?imageMogr2/format/webp)
 
 ```c++
 slice2 := slice1
@@ -1226,9 +1226,9 @@ copy(slice3,slice2) //复制操作后两个切片是独立的
 
 ### map
 
-![image-20250128095014027](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128095014027.png)
+![image-20250128095014027](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128095014027.png?imageMogr2/format/webp)
 
-![image-20250128095206696](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128095206696.png)
+![image-20250128095206696](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128095206696.png?imageMogr2/format/webp)
 
 
 
@@ -1259,15 +1259,15 @@ map[one:22222 two:2]
 指针 map 切片 Channel Interface 都是引用类型，其中出现这种现象
 ```
 
-![image-20250128121738985](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128121738985.png)
+![image-20250128121738985](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128121738985.png?imageMogr2/format/webp)
 
-![image-20250128122109251](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128122109251.png)
-
-
+![image-20250128122109251](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128122109251.png?imageMogr2/format/webp)
 
 
 
-![image-20250128122355686](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128122355686.png)
+
+
+![image-20250128122355686](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128122355686.png?imageMogr2/format/webp)
 
 
 
@@ -1379,11 +1379,11 @@ main.main.func2()
 
 
 
-![image-20250128124112196](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124112196.png)
+![image-20250128124112196](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124112196.png?imageMogr2/format/webp)
 
 
 
-![image-20250128124127957](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124127957.png)
+![image-20250128124127957](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124127957.png?imageMogr2/format/webp)
 
 
 
@@ -1413,25 +1413,25 @@ func main() {
 
 ```
 
-![image-20250128124608596](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124608596.png)
+![image-20250128124608596](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124608596.png?imageMogr2/format/webp)
 
 ### nil
 
 
 
-![image-20250128124718565](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124718565.png)
+![image-20250128124718565](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128124718565.png?imageMogr2/format/webp)
 
 nil的指针是一样的
 
-![image-20250128125043698](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125043698.png)
+![image-20250128125043698](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125043698.png?imageMogr2/format/webp)
 
-![image-20250128125054948](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125054948.png)
+![image-20250128125054948](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125054948.png?imageMogr2/format/webp)
 
-![image-20250128125302664](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125302664.png)
+![image-20250128125302664](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125302664.png?imageMogr2/format/webp)
 
 new和make
 
-![image-20250128125352847](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125352847.png)
+![image-20250128125352847](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128125352847.png?imageMogr2/format/webp)
 
 ## 流程相关
 
@@ -1462,9 +1462,9 @@ func main() {
 
 **格式是固定的else要写在{之后**
 
-![image-20250128130341062](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128130341062.png)
+![image-20250128130341062](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128130341062.png?imageMogr2/format/webp)
 
-![image-20250128130421603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128130421603.png)
+![image-20250128130421603](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250128130421603.png?imageMogr2/format/webp)
 
 ```c++
 package main
@@ -1577,7 +1577,7 @@ func main() {
 
 后续基础语法学习直接跟进原有文档，记录实际项目代码以及一些不懂的点
 
-![image-20250130093715171](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250130093715171.png)
+![image-20250130093715171](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250130093715171.png?imageMogr2/format/webp)
 
 ```c++
 func test(fn func() int) int {

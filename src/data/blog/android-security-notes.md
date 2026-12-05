@@ -154,7 +154,7 @@ Java.perform(function () {
 adb shell dumpsys activity top | grep ACTIVITY
 ```
 
-![image-20250809160401490](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250809160401490.png)
+![image-20250809160401490](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250809160401490.png?imageMogr2/format/webp)
 
 
 
@@ -170,23 +170,23 @@ adb shell dumpsys activity top | grep ACTIVITY
 
 ### 逆向工具
 
-![image-20250206214007813](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250206214007813.png)
+![image-20250206214007813](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250206214007813.png?imageMogr2/format/webp)
 
 adb常用命令
 
-​	![image-20250206222202486](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250206222202486.png)
+​	![image-20250206222202486](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250206222202486.png?imageMogr2/format/webp)
 
 
 
-![image-20250207134303559](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134303559.png)
+![image-20250207134303559](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134303559.png?imageMogr2/format/webp)
 
 
 
-![image-20250207134607598](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134607598.png)
+![image-20250207134607598](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134607598.png?imageMogr2/format/webp)
 
 
 
-![image-20250207134850717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134850717.png)
+![image-20250207134850717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207134850717.png?imageMogr2/format/webp)
 
 Android目录
 
@@ -233,21 +233,21 @@ android调试模拟器异常
 
 
 
-![image-20250207184046334](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184046334.png)
+![image-20250207184046334](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184046334.png?imageMogr2/format/webp)
 
 
 
-![image-20250207184618221](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184618221.png)
+![image-20250207184618221](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184618221.png?imageMogr2/format/webp)
 
 
 
-![image-20250207184942932](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184942932.png)
+![image-20250207184942932](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207184942932.png?imageMogr2/format/webp)
 
 
 
 打开app执行类的顺序
 
-![image-20250207185713243](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207185713243.png)
+![image-20250207185713243](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207185713243.png?imageMogr2/format/webp)
 
 如果存在
 
@@ -265,7 +265,7 @@ android调试模拟器异常
 
 
 
-![image-20250207190117263](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207190117263.png)
+![image-20250207190117263](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207190117263.png?imageMogr2/format/webp)
 
 
 
@@ -273,7 +273,7 @@ android调试模拟器异常
 
 1.layout xml文件中button定义绑定的对应方法
 
-![image-20250207222645030](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207222645030.png)
+![image-20250207222645030](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207222645030.png?imageMogr2/format/webp)
 
 2.根据上图中的按钮id，把方法绑定到对应的按钮id上面
 
@@ -281,23 +281,23 @@ android调试模拟器异常
 Button button = binding.button;
 ```
 
-![image-20250207223006529](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223006529.png)
+![image-20250207223006529](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223006529.png?imageMogr2/format/webp)
 
 实现函数内的接口
 
-![image-20250207223018595](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223018595.png)
+![image-20250207223018595](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223018595.png?imageMogr2/format/webp)
 
-![image-20250207223038372](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223038372.png)
+![image-20250207223038372](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223038372.png?imageMogr2/format/webp)
 
 3.继承方法二中的接口，实现其中的方法，将类的匿名成员传入
 
-![image-20250207223222380](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223222380.png)
+![image-20250207223222380](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223222380.png?imageMogr2/format/webp)
 
-![image-20250207223231876](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223231876.png)
+![image-20250207223231876](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223231876.png?imageMogr2/format/webp)
 
 4.在MainActivity类中继承按钮接口，实现方法，将本类新的对象或者this传入
 
-![image-20250207223530220](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223530220.png)
+![image-20250207223530220](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207223530220.png?imageMogr2/format/webp)
 
 多个按钮 传入进去onclick方法之后可以根据按钮id区分
 
@@ -307,7 +307,7 @@ Button button = binding.button;
 Toast.makeText(MainActivity.this,"hello")
 ```
 
-![image-20250207225228456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225228456.png)
+![image-20250207225228456](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225228456.png?imageMogr2/format/webp)
 
 ```c++
 点击按钮之后弹出的提示，可以进行hook，定位关键函数位置
@@ -319,21 +319,21 @@ layout xml文件配置
 
 仍然是binding.textView获取组件
 
-![image-20250207225454042](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225454042.png)
+![image-20250207225454042](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225454042.png?imageMogr2/format/webp)
 
 android推荐把字符串存储到资源文件当中，以id的形式引入
 
 
 
-![image-20250207225906509](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225906509.png)
+![image-20250207225906509](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225906509.png?imageMogr2/format/webp)
 
 引用
 
-![image-20250207225933550](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225933550.png)
+![image-20250207225933550](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207225933550.png?imageMogr2/format/webp)
 
 在代码中引用
 
-![image-20250207230024932](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207230024932.png)
+![image-20250207230024932](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207230024932.png?imageMogr2/format/webp)
 
 ```c++
 R.string.字符名称
@@ -348,7 +348,7 @@ R.string.字符名称
 
 通过硬编码定位字符串位置
 
-![image-20250207231027867](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207231027867.png)
+![image-20250207231027867](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250207231027867.png?imageMogr2/format/webp)
 
 [Android中使用switch-case遇到case R.id.xxx报错_android switch case-CSDN博客](https://blog.csdn.net/qq_56385479/article/details/136320953)
 
@@ -416,15 +416,15 @@ jadx中字符串位置
 
 代码中步入
 
-![image-20250208111129799](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111129799.png)
+![image-20250208111129799](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111129799.png?imageMogr2/format/webp)
 
-![image-20250208111136296](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111136296.png)
+![image-20250208111136296](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111136296.png?imageMogr2/format/webp)
 
 全局搜索地址值即可
 
-![image-20250208110528817](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208110528817.png)
+![image-20250208110528817](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208110528817.png?imageMogr2/format/webp)
 
-![image-20250208111204997](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111204997.png)
+![image-20250208111204997](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208111204997.png?imageMogr2/format/webp)
 
 
 
@@ -432,19 +432,19 @@ EditText
 
 
 
-![image-20250208112631158](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208112631158.png)
+![image-20250208112631158](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208112631158.png?imageMogr2/format/webp)
 
 
 
 ## java层逆向
 
-![image-20250208113011109](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208113011109.png)
+![image-20250208113011109](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208113011109.png?imageMogr2/format/webp)
 
 rocapture
 
 Hook的抓包脚本
 
-![image-20250208114138103](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208114138103.png)
+![image-20250208114138103](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208114138103.png?imageMogr2/format/webp)
 
 ```c++
 目前burpsuite代理走的都是http请求，这里主要注意网络传输层面
@@ -454,7 +454,7 @@ https的请求原理
 
 
 
-![image-20250208153449229](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208153449229.png)
+![image-20250208153449229](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250208153449229.png?imageMogr2/format/webp)
 
 ```c++
 客户端访问服务器，服务器返回自己的公钥，之后本地客户端用公钥加密之后用来交流的对称密钥，发送给服务器，之后客户端与服务器使用对称密钥来交换
@@ -477,13 +477,13 @@ app端与服务端是同一人员开发，可以判断访问获取的证书是�
 
 
 
-![image-20250401205321267](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401205321267.png)
+![image-20250401205321267](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401205321267.png?imageMogr2/format/webp)
 
 [Android_Uiautomatorviewer闪退问题，已解决 - 肥仔鸭 - 博客园](https://www.cnblogs.com/feizaiya/p/17485760.html)
 
 做了还是不太行，但是发现jar文件可以直接点开
 
-![image-20250401221914024](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401221914024.png)
+![image-20250401221914024](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401221914024.png?imageMogr2/format/webp)
 
 最终这篇文章解决哎哎
 
@@ -493,11 +493,11 @@ app端与服务端是同一人员开发，可以判断访问获取的证书是�
 
 1.定位组件定位代码
 
-![image-20250401224906356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401224906356.png)
+![image-20250401224906356](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401224906356.png?imageMogr2/format/webp)
 
 如果禁止截屏需要hook掉函数
 
-![image-20250401225205962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401225205962.png)
+![image-20250401225205962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250401225205962.png?imageMogr2/format/webp)
 
 得到登录按钮Id
 
@@ -507,27 +507,27 @@ jadx全局搜索
 
 
 
-![image-20250402191026673](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191026673.png)
+![image-20250402191026673](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191026673.png?imageMogr2/format/webp)
 
 实习了按钮的接口，实习的接口方法如下
 
-![image-20250402191058052](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191058052.png)
+![image-20250402191058052](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191058052.png?imageMogr2/format/webp)
 
 2.
 
 搜索发包链接，发包参数
 
-![image-20250402191534330](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191534330.png)
+![image-20250402191534330](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402191534330.png?imageMogr2/format/webp)
 
 hook方法(推荐)
 
-![image-20250402193049895](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402193049895.png)
+![image-20250402193049895](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402193049895.png?imageMogr2/format/webp)
 
-![image-20250402192228717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402192228717.png)
+![image-20250402192228717](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402192228717.png?imageMogr2/format/webp)
 
 可以对函数名参数进行加密避免字符串搜索
 
-![image-20250402192900918](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402192900918.png)
+![image-20250402192900918](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250402192900918.png?imageMogr2/format/webp)
 
 1.hook 标准java加密代码
 
@@ -641,7 +641,7 @@ rpc.exports = {
 
 1.
 
-![image-20250405201205612](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201205612.png)
+![image-20250405201205612](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201205612.png?imageMogr2/format/webp)
 
 提示输入
 
@@ -695,11 +695,11 @@ print(process)
 sys.stdin.read()  # 程序等待, 防止程序结束
 ```
 
-![image-20250405201546046](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201546046.png)
+![image-20250405201546046](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201546046.png?imageMogr2/format/webp)
 
 这里默认一般都是app的名字
 
-![image-20250405201611146](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201611146.png)
+![image-20250405201611146](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201611146.png?imageMogr2/format/webp)
 
 附加进程
 
@@ -736,7 +736,7 @@ sys.stdin.read()  # 程序等待, 防止程序结束
 
 AndroidManifest.xml文件中寻找入口类
 
-![image-20250405201742896](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201742896.png)
+![image-20250405201742896](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405201742896.png?imageMogr2/format/webp)
 
 ```c++
  <activity
@@ -750,7 +750,7 @@ AndroidManifest.xml文件中寻找入口类
 
 ```
 
-![image-20250405202259052](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405202259052.png)
+![image-20250405202259052](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405202259052.png?imageMogr2/format/webp)
 
 ```c++
 在activity创建时会触发onCreate方法，随机生成0-100的变量i,由于i在界面创建以后不会更改，我们只需要输出打印(i * 2) + 4的值传入即可
@@ -780,9 +780,9 @@ Java.perform(function () {
 
 2.
 
-![image-20250405203350165](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405203350165.png)
+![image-20250405203350165](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405203350165.png?imageMogr2/format/webp)
 
-![image-20250405203510108](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405203510108.png)
+![image-20250405203510108](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405203510108.png?imageMogr2/format/webp)
 
 #### 需要调用静态方法并传入参数
 
@@ -798,11 +798,11 @@ Java.perform(function () {
 
 直接运行就会执行hook.get_flag(4919)，调用类中的静态方法
 
-![image-20250405204720156](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405204720156.png)
+![image-20250405204720156](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405204720156.png?imageMogr2/format/webp)
 
 3
 
-![image-20250405204829141](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405204829141.png)
+![image-20250405204829141](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405204829141.png?imageMogr2/format/webp)
 
 ```c++
   if (Checker.code == 512) {
@@ -856,7 +856,7 @@ Java.perform(function () {
 
 4.
 
-![image-20250405210522246](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405210522246.png)
+![image-20250405210522246](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405210522246.png?imageMogr2/format/webp)
 
 #### 获得flag的是非静态方法，且MainActivity不存在相关的类的对象，需要创建一个新的对象调用方法
 
@@ -870,13 +870,13 @@ Java.perform(function () {
 });
 ```
 
-![image-20250405210903766](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405210903766.png)
+![image-20250405210903766](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405210903766.png?imageMogr2/format/webp)
 
 5使用frida获取创建类的实例
 
 
 
-![image-20250405211752161](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405211752161.png)
+![image-20250405211752161](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405211752161.png?imageMogr2/format/webp)
 
 需要调用类的成员函数
 
@@ -901,15 +901,15 @@ Java.performNow(function() {
 });
 ```
 
-![image-20250405212513019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405212513019.png)
+![image-20250405212513019](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405212513019.png?imageMogr2/format/webp)
 
 6
 
 
 
-![image-20250405213925313](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405213925313.png)
+![image-20250405213925313](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405213925313.png?imageMogr2/format/webp)
 
-![image-20250405214409209](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405214409209.png)
+![image-20250405214409209](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405214409209.png?imageMogr2/format/webp)
 
 算是前两节综合，需要新建一个对象，传入获取的实例的函数之中
 
@@ -931,7 +931,7 @@ Java.performNow(function() {
 
 7
 
-![image-20250405215717807](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405215717807.png)
+![image-20250405215717807](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250405215717807.png?imageMogr2/format/webp)
 
 hook Checker的构造方法 ，这里使用frida的spawn模式（新开一个app进行hook），用attach模式不会hook到构造函数，因为onCreate方法在app打开已经执行
 
@@ -988,7 +988,7 @@ frida hook so 是如何实现: 通过内存地址进行函数 hook
 
 ```
 
-![image-20250810155325184](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810155325184.png)
+![image-20250810155325184](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810155325184.png?imageMogr2/format/webp)
 
 
 
@@ -998,7 +998,7 @@ frida hook so 是如何实现: 通过内存地址进行函数 hook
 
 
 
-![Snipaste_2025-08-10_16-15-16](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/Snipaste_2025-08-10_16-15-16.png)
+![Snipaste_2025-08-10_16-15-16](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/Snipaste_2025-08-10_16-15-16.png?imageMogr2/format/webp)
 
 
 
@@ -1033,7 +1033,7 @@ https://github.com/DERE-ad2001/Frida-Labs
 
 ### 0x8
 
-![image-20250810160823242](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810160823242.png)
+![image-20250810160823242](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810160823242.png?imageMogr2/format/webp)
 
 
 
@@ -1041,7 +1041,7 @@ ida打开so文件
 
 有导出，导出表确定函数名字
 
-![image-20250810160850211](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810160850211.png)
+![image-20250810160850211](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810160850211.png?imageMogr2/format/webp)
 
 
 
@@ -1074,19 +1074,19 @@ Interceptor.attach(n_addr_func, {
 
 
 
-![image-20250810161220280](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810161220280.png)
+![image-20250810161220280](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810161220280.png?imageMogr2/format/webp)
 
 通过地址偏移
 
-![image-20250810165106520](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165106520.png)
+![image-20250810165106520](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165106520.png?imageMogr2/format/webp)
 
-![image-20250810165134411](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165134411.png)
-
-
+![image-20250810165134411](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165134411.png?imageMogr2/format/webp)
 
 
 
-![image-20250810165232815](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165232815.png)
+
+
+![image-20250810165232815](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810165232815.png?imageMogr2/format/webp)
 
 
 
@@ -1154,7 +1154,7 @@ AnonymousClass1["onClick"].implementation = function (v) {
 
 
 
-![image-20250810170245357](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810170245357.png)
+![image-20250810170245357](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810170245357.png?imageMogr2/format/webp)
 
 > 利用jadx这个功能我们可以hook任意函数的写法，修改返回值，很简单。。。
 
@@ -1194,7 +1194,7 @@ MainActivity["check_flag"].implementation = function () {
 });
 ```
 
-![image-20250810170824649](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810170824649.png)
+![image-20250810170824649](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810170824649.png?imageMogr2/format/webp)
 
 
 
@@ -1234,13 +1234,13 @@ ghidra 加载看到的函数似乎友好一点，本题主要就是我们主动�
 
 
 
-![image-20250810172904959](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810172904959.png)
+![image-20250810172904959](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810172904959.png?imageMogr2/format/webp)
 
 而且ida反编译有的时候显示的参数类型也是不对的
 
 
 
-![image-20250810173016784](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810173016784.png)
+![image-20250810173016784](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810173016784.png?imageMogr2/format/webp)
 
 ```verilog
 var adr = Module.findBaseAddress("libfrida0xa.so").add(0x1DD60) // so文件，函数偏移地址
@@ -1258,7 +1258,7 @@ adb logcat --pid=$(adb shell pidof -s com.ad2001.frida0xa)
 //powershell下执行
 ```
 
-![image-20250810173942071](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810173942071.png)
+![image-20250810173942071](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810173942071.png?imageMogr2/format/webp)
 
 
 
@@ -1270,7 +1270,7 @@ adb logcat --pid=$(adb shell pidof -s com.ad2001.frida0xa)
 
 1.ida伪代码看的是空的
 
-![image-20250810175823567](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810175823567.png)
+![image-20250810175823567](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810175823567.png?imageMogr2/format/webp)
 
 
 
@@ -1278,7 +1278,7 @@ adb logcat --pid=$(adb shell pidof -s com.ad2001.frida0xa)
 
 
 
-![image-20250810180836089](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810180836089.png)
+![image-20250810180836089](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810180836089.png?imageMogr2/format/webp)
 
 
 
@@ -1290,17 +1290,17 @@ adb logcat --pid=$(adb shell pidof -s com.ad2001.frida0xa)
 
 需要装这个直接安装版本，注意除了要执行那个idaswitchpython.exe以外，还要把python111这个目录写到默认python的环境变量才能正常用assemble功能
 
-![image-20250810204636886](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204636886.png)
+![image-20250810204636886](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204636886.png?imageMogr2/format/webp)
 
 然后
 
-![image-20250810204820204](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204820204.png)
+![image-20250810204820204](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204820204.png?imageMogr2/format/webp)
 
 之后f5就进来了
 
 
 
-![image-20250810204917274](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204917274.png)
+![image-20250810204917274](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810204917274.png?imageMogr2/format/webp)
 
 
 
@@ -1341,11 +1341,11 @@ PS D:\androidtools\lib>
 
 这样再去看可以发现apk优先加载了lib目录的so文件
 
-![image-20250810211938843](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810211938843.png)
+![image-20250810211938843](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810211938843.png?imageMogr2/format/webp)
 
 这样我们直接点击不用hook就可以看到内容了
 
-![image-20250810212015069](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810212015069.png)
+![image-20250810212015069](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250810212015069.png?imageMogr2/format/webp)
 
 
 
@@ -1457,7 +1457,7 @@ https://github.com/t0thkr1s/allsafe
 
 来自小肩膀师傅的视频课程
 
-![image-20250117223722342](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117223722342.png)
+![image-20250117223722342](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117223722342.png?imageMogr2/format/webp)
 
 
 
@@ -1487,13 +1487,13 @@ frida安装注意和python安装的frida包版本一致
 
 
 
-![image-20250117230526545](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117230526545.png)
+![image-20250117230526545](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117230526545.png?imageMogr2/format/webp)
 
 
 
 [Release Frida 16.5.7 · frida/frida](https://github.com/frida/frida/releases/tag/16.5.7)
 
-![image-20250117230542494](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117230542494.png)
+![image-20250117230542494](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250117230542494.png?imageMogr2/format/webp)
 
 AndroidManifest.xml
 
@@ -1501,7 +1501,7 @@ AndroidManifest.xml
 
 
 
-![image-20250118090836921](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118090836921.png)
+![image-20250118090836921](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118090836921.png?imageMogr2/format/webp)
 
 
 
@@ -1537,11 +1537,11 @@ process = frida.get_remote_device().enumerate_processes()
 print(process)
 ```
 
-![image-20250118120302270](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120302270.png)
+![image-20250118120302270](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120302270.png?imageMogr2/format/webp)
 
 
 
-![image-20250118120340042](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120340042.png)
+![image-20250118120340042](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120340042.png?imageMogr2/format/webp)
 
 
 
@@ -1549,7 +1549,7 @@ Hook普通方法
 
 
 
-![image-20250118120838313](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120838313.png)
+![image-20250118120838313](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118120838313.png?imageMogr2/format/webp)
 
 
 
@@ -1595,15 +1595,15 @@ sys.stdin.read()
 
 
 
-![image-20250118121554306](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118121554306.png)
+![image-20250118121554306](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118121554306.png?imageMogr2/format/webp)
 
 
 
-![image-20250118122104252](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118122104252.png)
+![image-20250118122104252](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118122104252.png?imageMogr2/format/webp)
 
 这部分的代码相当于已经进入到hook函数的实例类的内部，可以正常使用在类内编写函数代码的this等等java代码
 
-![image-20250118123816150](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118123816150.png)
+![image-20250118123816150](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118123816150.png?imageMogr2/format/webp)
 
 ```c++
 运行python代码之前需要应用运行，如果碰到应用一打开就运行的代码可以先运行应用再返回再打开进行Hook
@@ -1615,7 +1615,7 @@ Hook构造方法
 
 
 
-![image-20250118123848349](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118123848349.png)	
+![image-20250118123848349](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20250118123848349.png?imageMogr2/format/webp)	
 
 ```c++
 var money = Java.use('com.xiaojianbang.app.Money');

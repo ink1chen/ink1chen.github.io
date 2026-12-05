@@ -26,7 +26,7 @@ https://www.leavesongs.com/media/attachment/2018/11/23/challenge-0.0.1-SNAPSHOT.
 
 只提一个坑点
 
-![image-20241026183249384](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183249384.png)
+![image-20241026183249384](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183249384.png?imageMogr2/format/webp)
 
 
 
@@ -52,7 +52,7 @@ java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=127.0.0.1:500
 
 把解压jar包的文件夹复制到另外一个文件夹里面
 
-![image-20241026183614977](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183614977.png)
+![image-20241026183614977](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183614977.png?imageMogr2/format/webp)
 
 把BOOT-INF classes 下的io开头的包名文件
 
@@ -60,7 +60,7 @@ java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=127.0.0.1:500
 
 
 
-![image-20241026183705028](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183705028.png)
+![image-20241026183705028](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183705028.png?imageMogr2/format/webp)
 
 
 
@@ -70,19 +70,19 @@ java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=127.0.0.1:500
 
 然后添加jar包和lib文件夹依赖
 
-![image-20241026183909834](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183909834.png)
+![image-20241026183909834](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183909834.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20241026183819181](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183819181.png)
+![image-20241026183819181](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183819181.png?imageMogr2/format/webp)
 
 
 
 可以看到idea已经认出来包名了，
 
-![image-20241026183928579](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183928579.png)
+![image-20241026183928579](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20241026183928579.png?imageMogr2/format/webp)
 
 
 

@@ -18,11 +18,11 @@ hideEditPost: true
 
 
 
-![image-20240116183121220](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116183121220.png)
+![image-20240116183121220](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116183121220.png?imageMogr2/format/webp)
 
 ## 文件包含
 
-![image-20240116183935852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116183935852.png)
+![image-20240116183935852](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116183935852.png?imageMogr2/format/webp)
 
 file_get_contents 可以传入数据流或者文件名或者协议
 
@@ -45,7 +45,7 @@ php://filter/convert.base64-encode/resource=flag.php
 
 
 
-![image-20240116221456281](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116221456281.png)
+![image-20240116221456281](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240116221456281.png?imageMogr2/format/webp)
 
 
 
@@ -55,15 +55,15 @@ php://filter/convert.base64-encode/resource=flag.php
 
 
 
-![image-20240117093643360](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117093643360.png)
+![image-20240117093643360](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117093643360.png?imageMogr2/format/webp)
 
-![image-20240117094321830](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117094321830.png)
+![image-20240117094321830](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117094321830.png?imageMogr2/format/webp)
 
 
 
 php5 中intval 存在问题，会将intval('2e5') 转换为2
 
-![image-20240117094707459](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117094707459.png)
+![image-20240117094707459](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240117094707459.png?imageMogr2/format/webp)
 
 ## 信息收集
 
@@ -71,13 +71,13 @@ php5 中intval 存在问题，会将intval('2e5') 转换为2
 
 
 
-![image-20240123190339617](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190339617.png)
+![image-20240123190339617](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190339617.png?imageMogr2/format/webp)
 
 
 
 ### web2
 
-![image-20240123190614638](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190614638.png)
+![image-20240123190614638](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190614638.png?imageMogr2/format/webp)
 
 页面不允许右键。
 
@@ -85,13 +85,13 @@ php5 中intval 存在问题，会将intval('2e5') 转换为2
 
 ### web3
 
-![image-20240123190944710](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190944710.png)
+![image-20240123190944710](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123190944710.png?imageMogr2/format/webp)
 
 没开burp，响应报头。
 
 ### web4
 
-![image-20240123191140428](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123191140428.png)
+![image-20240123191140428](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123191140428.png?imageMogr2/format/webp)
 
 ### web5
 
@@ -99,7 +99,7 @@ php5 中intval 存在问题，会将intval('2e5') 转换为2
 
 index.phps
 
-![image-20240123192443773](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123192443773.png)
+![image-20240123192443773](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123192443773.png?imageMogr2/format/webp)
 
 ### web6
 
@@ -107,7 +107,7 @@ www.zip
 
 
 
-![image-20240123194220129](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123194220129.png)
+![image-20240123194220129](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123194220129.png?imageMogr2/format/webp)
 
 
 
@@ -119,7 +119,7 @@ www.zip
 
 ### web8
 
-![image-20240123201014832](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123201014832.png)
+![image-20240123201014832](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123201014832.png?imageMogr2/format/webp)
 
 /.svn/
 
@@ -127,7 +127,7 @@ www.zip
 
 
 
-![image-20240123201038399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123201038399.png)
+![image-20240123201038399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123201038399.png?imageMogr2/format/webp)
 
 ### web9
 
@@ -135,7 +135,7 @@ swp泄露
 
 
 
-![image-20240123204511741](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123204511741.png)
+![image-20240123204511741](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123204511741.png?imageMogr2/format/webp)
 
 
 
@@ -143,7 +143,7 @@ swp泄露
 
 cookie
 
-![image-20240123205046592](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123205046592.png)
+![image-20240123205046592](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240123205046592.png?imageMogr2/format/webp)
 
 
 
@@ -165,25 +165,25 @@ nslookup -query=any flag.ctfshow.com
 
 ### web12
 
-![image-20240124085707865](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124085707865.png)
+![image-20240124085707865](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124085707865.png?imageMogr2/format/webp)
 
 电话为admin密码
 
-![image-20240124085653399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124085653399.png)
+![image-20240124085653399](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124085653399.png?imageMogr2/format/webp)
 
 ### web13
 
-![image-20240124103430077](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103430077.png)
+![image-20240124103430077](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103430077.png?imageMogr2/format/webp)
 
 
 
 document泄露
 
-![image-20240124103444883](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103444883.png)
+![image-20240124103444883](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103444883.png?imageMogr2/format/webp)
 
 
 
-![image-20240124103515826](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103515826.png)
+![image-20240124103515826](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124103515826.png?imageMogr2/format/webp)
 
 ### web14
 
@@ -191,7 +191,7 @@ document泄露
 
 前台图片爆editor
 
-![image-20240124104812569](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124104812569.png)
+![image-20240124104812569](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124104812569.png?imageMogr2/format/webp)
 
 
 
@@ -199,13 +199,13 @@ document泄露
 
 
 
-![image-20240124104916816](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124104916816.png)
+![image-20240124104916816](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124104916816.png?imageMogr2/format/webp)
 
 
 
 ### web15
 
-![image-20240124105354548](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105354548.png)
+![image-20240124105354548](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105354548.png?imageMogr2/format/webp)
 
 
 
@@ -213,54 +213,54 @@ document泄露
 
 
 
-![image-20240124105421545](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105421545.png)
+![image-20240124105421545](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105421545.png?imageMogr2/format/webp)
 
-![image-20240124105433636](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105433636.png)
+![image-20240124105433636](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124105433636.png?imageMogr2/format/webp)
 
 ### web16
 
 字典里没有tz.php的php探测界面，已经添加了，
 
-![image-20240124110629272](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124110629272.png)
+![image-20240124110629272](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124110629272.png?imageMogr2/format/webp)
 
 
 
-![image-20240124110645508](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124110645508.png)
+![image-20240124110645508](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124110645508.png?imageMogr2/format/webp)
 
 看的wp
 
 ### web17
 
-![image-20240124111927418](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124111927418.png)
+![image-20240124111927418](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124111927418.png?imageMogr2/format/webp)
 
 backup.sql
 
 ### web18
 
-![image-20240124115620929](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115620929.png)
+![image-20240124115620929](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115620929.png?imageMogr2/format/webp)
 
 
 
-![image-20240124115634367](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115634367.png)
+![image-20240124115634367](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115634367.png?imageMogr2/format/webp)
 
 
 
-![image-20240124115644406](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115644406.png)
+![image-20240124115644406](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124115644406.png?imageMogr2/format/webp)
 
 
 ### web19
 
-![image-20240124120511538](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124120511538.png)
+![image-20240124120511538](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124120511538.png?imageMogr2/format/webp)
 
 
 
 前端js分析，aes解密
 
-![image-20240124120536154](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124120536154.png)
+![image-20240124120536154](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124120536154.png?imageMogr2/format/webp)
 
 ### web20
 
-![image-20240124121025965](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124121025965.png)
+![image-20240124121025965](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124121025965.png?imageMogr2/format/webp)
 
 /db/db.mdb
 
@@ -276,13 +276,13 @@ basic认证爆破
 
 notepad++
 
-![image-20240124191521008](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191521008.png)
+![image-20240124191521008](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191521008.png?imageMogr2/format/webp)
 
-![image-20240124191531841](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191531841.png)
+![image-20240124191531841](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191531841.png?imageMogr2/format/webp)
 
 
 
-![image-20240124191756875](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191756875.png)
+![image-20240124191756875](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124191756875.png?imageMogr2/format/webp)
 
 
 
@@ -296,7 +296,7 @@ notepad++
 
 认证爆破的时候去掉url编码
 
-![image-20240124195136527](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124195136527.png)
+![image-20240124195136527](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124195136527.png?imageMogr2/format/webp)
 
 
 
@@ -304,7 +304,7 @@ notepad++
 
 
 
-![image-20240124195200785](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124195200785.png)
+![image-20240124195200785](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240124195200785.png?imageMogr2/format/webp)
 
 ### web22
 
@@ -324,13 +324,13 @@ md5爆破，像宽搜，后面补
 
 
 
-![image-20240126204753881](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126204753881.png)
+![image-20240126204753881](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126204753881.png?imageMogr2/format/webp)
 
 
 
 mt_srand(372619038);后生成的mt_rand()是固定的值
 
-![image-20240126204829166](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126204829166.png)
+![image-20240126204829166](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126204829166.png?imageMogr2/format/webp)
 
 ### web25
 
@@ -378,7 +378,7 @@ mt_srand()用于确定随机数种子，一旦我们知道种子，那么mt_rand
 
 得到跑出的第二个种子正确答案，注意php版本
 
-![image-20240126214520962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126214520962.png)
+![image-20240126214520962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126214520962.png?imageMogr2/format/webp)
 
 接着写出token值
 
@@ -386,13 +386,13 @@ mt_srand()用于确定随机数种子，一旦我们知道种子，那么mt_rand
 
 
 
-![image-20240126214549215](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126214549215.png)
+![image-20240126214549215](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126214549215.png?imageMogr2/format/webp)
 
 
 
 ### web26
 
-![image-20240126220052157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126220052157.png)
+![image-20240126220052157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126220052157.png?imageMogr2/format/webp)
 
 
 
@@ -406,7 +406,7 @@ xls信息收集爆破身份八位数出生日期
 
 fuzzDicts-master\passwordDict\birth.txt github项目
 
-![image-20240126223022157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223022157.png)
+![image-20240126223022157](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223022157.png?imageMogr2/format/webp)
 
 
 
@@ -418,13 +418,13 @@ fuzzDicts-master\passwordDict\birth.txt github项目
 
 
 
-![image-20240126223100164](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223100164.png)
+![image-20240126223100164](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223100164.png?imageMogr2/format/webp)
 
 
 
 
 
-![image-20240126223134637](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223134637.png)
+![image-20240126223134637](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126223134637.png?imageMogr2/format/webp)
 
 
 
@@ -436,9 +436,9 @@ fuzzDicts-master\passwordDict\birth.txt github项目
 
 
 
-![image-20240126224053098](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126224053098.png)
+![image-20240126224053098](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126224053098.png?imageMogr2/format/webp)
 
-![image-20240126224108211](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126224108211.png)
+![image-20240126224108211](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240126224108211.png?imageMogr2/format/webp)
 
 
 
@@ -683,7 +683,7 @@ if(isset($_GET['c'])){
 
 
 
-![image-20240127092228994](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240127092228994.png)
+![image-20240127092228994](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240127092228994.png?imageMogr2/format/webp)
 
 
 
@@ -1735,7 +1735,7 @@ if(isset($_GET['code'])){
 
 吗?
 
-![image-20240201110105177](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240201110105177.png)
+![image-20240201110105177](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240201110105177.png?imageMogr2/format/webp)
 
 
 

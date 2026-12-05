@@ -28,7 +28,7 @@ hideEditPost: true
 
 
 
-![image-20261205213323751](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213323751.png)
+![image-20261205213323751](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213323751.png?imageMogr2/format/webp)
 
 是一个正常用户注册界面
 
@@ -38,13 +38,13 @@ hideEditPost: true
 
 
 
-![image-20261205213343904](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213343904.png)
+![image-20261205213343904](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213343904.png?imageMogr2/format/webp)
 
 
 
 参数值为b1,b4
 
-![image-20240510175431873](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510175431873.png)
+![image-20240510175431873](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510175431873.png?imageMogr2/format/webp)
 
 
 
@@ -54,7 +54,7 @@ hideEditPost: true
 
 
 
-![image-20261205213455911](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213455911.png)
+![image-20261205213455911](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20261205213455911.png?imageMogr2/format/webp)
 
 
 
@@ -82,7 +82,7 @@ hideEditPost: true
 
 
 
-![image-20240510175914392](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510175914392.png)
+![image-20240510175914392](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510175914392.png?imageMogr2/format/webp)
 
 
 
@@ -94,7 +94,7 @@ hideEditPost: true
 
 
 
-![image-20240510195202384](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195202384.png)
+![image-20240510195202384](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195202384.png?imageMogr2/format/webp)
 
 这里漏洞已经修复但是不影响我们说思路
 
@@ -114,7 +114,7 @@ hideEditPost: true
 
 
 
-![image-20240510195218962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195218962.png)
+![image-20240510195218962](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195218962.png?imageMogr2/format/webp)
 
 成功返现我们修改了参数值，之后就可以正常登录后台了无需被审核了。
 
@@ -126,11 +126,11 @@ hideEditPost: true
 
 
 
-![image-20240510180429385](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180429385.png)
+![image-20240510180429385](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180429385.png?imageMogr2/format/webp)
 
 
 
-![image-20240510180443113](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180443113.png)
+![image-20240510180443113](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180443113-redacted.png?imageMogr2/format/webp)
 
 
 
@@ -144,7 +144,7 @@ hideEditPost: true
 
 
 
-![image-20240510180816948](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180816948.png)
+![image-20240510180816948](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510180816948.png?imageMogr2/format/webp)
 
 几个关键参数我们注意下，
 
@@ -156,7 +156,7 @@ hideEditPost: true
 
 
 
-![image-20240510181801628](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510181801628.png)
+![image-20240510181801628](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510181801628-redacted.png?imageMogr2/format/webp)
 
 
 
@@ -168,7 +168,7 @@ hideEditPost: true
 
 我们尝试增加balance字段修改金钱
 
-![image-20240510195302862](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195302862.png)
+![image-20240510195302862](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510195302862.png?imageMogr2/format/webp)
 
 
 
@@ -176,7 +176,7 @@ hideEditPost: true
 
 
 
-![image-20240510182938556](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510182938556.png)
+![image-20240510182938556](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510182938556.png?imageMogr2/format/webp)
 
 
 
@@ -194,7 +194,7 @@ hideEditPost: true
 
 
 
-![image-20240510183751059](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510183751059.png)
+![image-20240510183751059](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510183751059.png?imageMogr2/format/webp)
 
 
 
@@ -210,7 +210,7 @@ hideEditPost: true
 
 
 
-![image-20240510183930990](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510183930990.png)
+![image-20240510183930990](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510183930990.png?imageMogr2/format/webp)
 
 
 
@@ -260,7 +260,7 @@ GET /**/userdetail?id=**
 
 找到修改个人邮箱界面
 
-![image-20240510193813217](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510193813217.png)
+![image-20240510193813217](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510193813217.png?imageMogr2/format/webp)
 
 修改下自身邮箱抓包
 
@@ -280,7 +280,7 @@ POST /***/updateuser HTTP/1.1
 
 
 
-![image-20240510194841179](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194841179.png)
+![image-20240510194841179](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194841179.png?imageMogr2/format/webp)
 
 
 
@@ -290,7 +290,7 @@ POST /***/updateuser HTTP/1.1
 
 
 
-![image-20240510194909924](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194909924.png)
+![image-20240510194909924](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194909924.png?imageMogr2/format/webp)
 
 
 
@@ -298,7 +298,7 @@ POST /***/updateuser HTTP/1.1
 
 
 
-![image-20240510194935498](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194935498.png)
+![image-20240510194935498](https://inkblog-1304016053.cos.ap-hongkong.myqcloud.com/blog/image-20240510194935498.png?imageMogr2/format/webp)
 
 
 
