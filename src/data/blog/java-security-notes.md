@@ -3433,7 +3433,7 @@ parseObject
 
 
 
-[Thymeleaf Fragment 注入漏洞复现及新姿势扩展 - 先知社区](https://xz.aliyun.com/t/9826?u_atoken=d079ee991854c12121b055030d605102&u_asig=1a0c380817352833425071873e00d2#toc-0)
+[Thymeleaf Fragment 注入漏洞复现及新姿势扩展 - 先知社区](https://xz.aliyun.com/t/9826#toc-0)
 
 
 

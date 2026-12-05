@@ -250,7 +250,7 @@ GET /**/userdetail?id=**
 
 
 
-{"code":200,"success":true,"data":{"auditState":"未实名认证","userId":"","userName":"ink321","userType":"12","isRealName":"0","isSign":"0","profileImg":"","description":"","isFreeze":"0","pwdLevel":"4","signUpTime":"","freezeComments":"","isImport":"0","email":"","phone":"","registerDate":"2024-04-16 23:25:57","roleId":"1"},"msg":"操作成功"}
+{"code":200,"success":true,"data":{"auditState":"未实名认证","userId":"","userName":"testuser","userType":"12","isRealName":"0","isSign":"0","profileImg":"","description":"","isFreeze":"0","pwdLevel":"4","signUpTime":"","freezeComments":"","isImport":"0","email":"","phone":"","registerDate":"2024-04-16 23:25:57","roleId":"1"},"msg":"操作成功"}
 
 
 
@@ -273,7 +273,7 @@ POST /***/updateuser HTTP/1.1
 
     
 
-{"userId":"*********","email":"213@qq.com"}
+{"userId":"*********","email":"test@example.com"}
 ```
 
 

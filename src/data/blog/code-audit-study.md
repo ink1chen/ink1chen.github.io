@@ -427,7 +427,7 @@ Accept-Language: zh-CN,zh;q=0.8,zh-TW;q=0.7,zh-HK;q=0.5,en-US;q=0.3,en;q=0.2
 Accept-Encoding: gzip, deflate
 Referer:http://vul.ink/phpcmsv9/index.php?clientid=email&email=test%40example.com&_=1727771863520&m=member&c=index&a=public_checkemail_ajax
 Connection: close
-Cookie: sYQDUGqqzHsearch_history=1%7C2%2C1%7C1%2C1df%7C1; PHPSESSID=30h88il21cepk3mjpq1sh4v5l0
+Cookie: sYQDUGqqzHsearch_history=1%7C2%2C1%7C1%2C1df%7C1; PHPSESSID=********
 Upgrade-Insecure-Requests: 1
 Priority: u=0, i
 Content-Type: application/x-www-form-urlencoded
@@ -638,7 +638,7 @@ http://vul.ink/phpcmsv9/phpsso_server/index.php?m=phpsso&c=index&a=getapplist&ap
 exit的同时输出信息
 
 ```c++
-a:1:{i:1;a:9:{s:5:"appid";s:1:"1";s:4:"type";s:9:"phpcms_v9";s:4:"name";s:9:"phpcms v9";s:3:"url";s:24:"http://vul.ink/phpcmsv9/";s:7:"authkey";s:32:"vaTOelhwRI1IDL5E4SX9Mk9hSgDMnazn";s:2:"ip";s:0:"";s:11:"apifilename";s:17:"api.php?op=phpsso";s:7:"charset";s:3:"gbk";s:8:"synlogin";s:1:"1";}}
+a:1:{i:1;a:9:{s:5:"appid";s:1:"1";s:4:"type";s:9:"phpcms_v9";s:4:"name";s:9:"phpcms v9";s:3:"url";s:24:"http://vul.ink/phpcmsv9/";s:7:"authkey";s:32:"********************************";s:2:"ip";s:0:"";s:11:"apifilename";s:17:"api.php?op=phpsso";s:7:"charset";s:3:"gbk";s:8:"synlogin";s:1:"1";}}
 ```
 
 D:\phpstudy_pro\WWW\vul.ink\phpcmsv9\caches\configs\system.php
@@ -1017,11 +1017,11 @@ Content-Length: 136
 Origin: http://vul.ink
 Connection: close
 Referer: http://vul.ink/phpyun/wap/index.php?m=login&c=index
-Cookie: sYQDUGqqzHusername=******; PHPSESSID=bhk8sbeh4gtgtkl39qfmqi3dr3; ashell=c0e024d9200b5705bc4804722636378a
+Cookie: sYQDUGqqzHusername=******; PHPSESSID=********; ashell=********
 Upgrade-Insecure-Requests: 1
 Priority: u=0, i
 
-usertype=&wxid=&username=admin'%20or%20'1'='1'union+select+1&password=admin&submit=%B5%C7%C2%BC&safekey=6ebda5788bbfec3c37a4762fc2fd7cff
+usertype=&wxid=&username=admin'%20or%20'1'='1'union+select+1&password=admin&submit=%B5%C7%C2%BC&safekey=********
 ```
 
 
@@ -1114,10 +1114,10 @@ Content-Length: 122
 Origin: http://vul.ink
 Connection: close
 Referer: http://vul.ink/phpyun/
-Cookie: sYQDUGqqzHusername=******; PHPSESSID=bhk8sbeh4gtgtkl39qfmqi3dr3; ashell=c0e024d9200b5705bc4804722636378a
+Cookie: sYQDUGqqzHusername=******; PHPSESSID=********; ashell=********
 Priority: u=0
 
-username=錦%27*&password=******&usertype=1&path=index&loginname=1&safekey=6ebda5788bbfec3c37a4762fc2fd7cff
+username=錦%27*&password=******&usertype=1&path=index&loginname=1&safekey=********
 ```
 
 
@@ -1163,7 +1163,7 @@ sqlmap可以正常注入但是我手工不行qvq
 
 
 ```c++
-https://xz.aliyun.com/t/6408?u_atoken=2ce802fef8cfa7fdcf2d8cdcd70bdf6b&u_asig=1a0c399817280538196826400e003e
+https://xz.aliyun.com/t/6408
 
 远程连接mysql服务器可以读取目标网站本地的文件
     利用：adminer，discuz的uccenter，一系列的连接mysql数据的操作。
@@ -2662,7 +2662,7 @@ _get() 触发qing
 
 
 ```c++
-https://xz.aliyun.com/t/14667?u_atoken=c0ee0e379643706dbedfa5ef74e6894b&u_asig=1a0c399817277914613602362e0047
+https://xz.aliyun.com/t/14667
 ```
 
 ```c++
