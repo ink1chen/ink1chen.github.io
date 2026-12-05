@@ -246,6 +246,32 @@ const nextPost =
       }
     </div>
 
+    <!-- Image lightbox -->
+    <div
+      id="image-lightbox"
+      data-pagefind-ignore
+      class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-label="图片预览"
+      aria-hidden="true"
+    >
+      <button
+        id="lightbox-close"
+        type="button"
+        class="absolute end-4 top-4 z-10 flex size-10 items-center justify-center rounded-full bg-white/10 text-2xl leading-none text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-white"
+        aria-label="关闭图片预览"
+      >
+        ×
+      </button>
+      <img
+        id="lightbox-img"
+        class="max-h-[92vh] max-w-[95vw] rounded-lg object-contain shadow-2xl"
+        alt=""
+        decoding="async"
+      />
+    </div>
+
     <!-- ═══════ Post footer section ═══════ -->
     <div class="relative mt-12 mb-8 flex items-center justify-center gap-4" aria-hidden="true">
       <div class="relative h-px flex-1 bg-linear-to-r from-transparent via-border/30 to-accent/20">
@@ -549,6 +575,91 @@ const nextPost =
     );
   }
   initTocSpy();
+</script>
+
+<script is:inline data-astro-rerun>
+  /** Click an article image to open it in a full-screen preview. */
+  function initImageLightbox() {
+    const overlay = document.getElementById("image-lightbox");
+    const preview = document.getElementById("lightbox-img");
+    const closeButton = document.getElementById("lightbox-close");
+    if (!overlay || !preview || !closeButton) return;
+
+    let lastFocused = null;
+    let previousOverflow = "";
+
+    function open(image) {
+      lastFocused = image;
+      preview.src = image.currentSrc || image.src;
+      preview.alt = image.alt || "";
+      previousOverflow = document.documentElement.style.overflow;
+      document.documentElement.style.overflow = "hidden";
+      overlay.classList.remove("hidden");
+      overlay.classList.add("flex");
+      overlay.setAttribute("aria-hidden", "false");
+      closeButton.focus();
+    }
+
+    function close() {
+      if (overlay.classList.contains("hidden")) return;
+      overlay.classList.add("hidden");
+      overlay.classList.remove("flex");
+      overlay.setAttribute("aria-hidden", "true");
+      preview.removeAttribute("src");
+      document.documentElement.style.overflow = previousOverflow;
+      if (lastFocused && typeof lastFocused.focus === "function") {
+        lastFocused.focus();
+      }
+      lastFocused = null;
+    }
+
+    const images = Array.from(document.querySelectorAll("#article img")).filter(
+      image => !image.closest("a")
+    );
+
+    for (const image of images) {
+      if (image.dataset.lightboxReady) continue;
+      image.dataset.lightboxReady = "1";
+      image.classList.add("cursor-zoom-in");
+      image.setAttribute("tabindex", "0");
+      image.setAttribute("role", "button");
+      image.setAttribute(
+        "aria-label",
+        image.alt ? `放大图片：${image.alt}` : "放大图片"
+      );
+      image.addEventListener("click", () => open(image));
+      image.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          open(image);
+        }
+      });
+    }
+
+    if (!overlay.dataset.bound) {
+      overlay.dataset.bound = "1";
+      overlay.addEventListener("click", event => {
+        if (event.target === overlay) close();
+      });
+      overlay.addEventListener("keydown", event => {
+        if (event.key === "Escape") close();
+      });
+      closeButton.addEventListener("click", close);
+    }
+
+    if (!window.__lightboxSwapBound) {
+      window.__lightboxSwapBound = true;
+      document.addEventListener("astro:before-swap", () => {
+        const current = document.getElementById("image-lightbox");
+        if (!current) return;
+        current.classList.add("hidden");
+        current.classList.remove("flex");
+        current.setAttribute("aria-hidden", "true");
+        document.documentElement.style.overflow = "";
+      });
+    }
+  }
+  initImageLightbox();
 </script>
 
 <style>
