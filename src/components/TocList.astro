@@ -12,7 +12,7 @@ type Props = {
 const { headings } = Astro.props;
 
 const indent = (depth: number) =>
-  depth <= 2 ? "ps-3" : depth === 3 ? "ps-6" : "ps-9";
+  depth <= 2 ? "ps-3" : depth === 3 ? "ps-5" : "ps-7";
 ---
 
 <ul class="space-y-0.5 border-s border-border/25">
@@ -23,7 +23,7 @@ const indent = (depth: number) =>
           href={`#${heading.slug}`}
           data-toc-link
           class:list={[
-            "toc-link -ms-px block border-s-2 border-transparent py-1 pe-2 text-[13px] leading-snug text-foreground/55 transition-colors hover:text-accent",
+            "toc-link -ms-px block border-s-2 border-transparent py-1 pe-1 text-xs leading-snug text-foreground/55 transition-colors hover:text-accent",
             indent(heading.depth),
           ]}
         >
