@@ -9,6 +9,7 @@ import ShareLinks from "@/components/ShareLinks.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import GalleryEmbed from "@/components/GalleryEmbed.astro";
+import TocList from "@/components/TocList.astro";
 import { getPath } from "@/utils/getPath";
 import { slugifyStr } from "@/utils/slugify";
 import { getReadingTime } from "@/utils/readingTime";
@@ -34,8 +35,11 @@ const {
   hideEditPost,
 } = post.data;
 
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const readingTime = post.body ? getReadingTime(post.body) : null;
+const tocHeadings = headings.filter(
+  heading => heading.depth >= 2 && heading.depth <= 4
+);
 
 let ogImageUrl: string | undefined;
 
@@ -201,12 +205,46 @@ const nextPost =
       </div>
     </header>
 
-    <article
-      id="article"
-      class="app-prose mt-8 w-full max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
+    <div
+      class:list={[
+        "mt-8",
+        tocHeadings.length > 2 &&
+          "xl:grid xl:grid-cols-[minmax(0,1fr)_16rem] xl:gap-10",
+      ]}
     >
-      <Content components={{ GalleryEmbed }} />
-    </article>
+      {
+        tocHeadings.length > 2 && (
+          <details class="mb-8 rounded-2xl border border-border/20 bg-muted/5 px-4 py-3 xl:hidden">
+            <summary class="cursor-pointer list-none font-firacode text-xs tracking-widest text-foreground/50 uppercase [&::-webkit-details-marker]:hidden">
+              目录
+            </summary>
+            <div class="mt-3 max-h-[60vh] overflow-y-auto">
+              <TocList headings={tocHeadings} />
+            </div>
+          </details>
+        )
+      }
+
+      <article
+        id="article"
+        class="app-prose w-full max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
+      >
+        <Content components={{ GalleryEmbed }} />
+      </article>
+
+      {
+        tocHeadings.length > 2 && (
+          <aside class="hidden xl:block" aria-label="文章目录">
+            <nav class="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pe-1">
+              <p class="mb-3 font-firacode text-[10px] tracking-widest text-foreground/40 uppercase">
+                目录
+              </p>
+              <TocList headings={tocHeadings} />
+            </nav>
+          </aside>
+        )
+      }
+    </div>
 
     <!-- ═══════ Post footer section ═══════ -->
     <div class="relative mt-12 mb-8 flex items-center justify-center gap-4" aria-hidden="true">
@@ -450,6 +488,59 @@ const nextPost =
   document.addEventListener("astro:after-swap", () =>
     window.scrollTo({ left: 0, top: 0, behavior: "instant" })
   );
+</script>
+
+<script is:inline data-astro-rerun>
+  /** Highlight the table-of-contents entry for the section in view. */
+  function initTocSpy() {
+    const links = Array.from(document.querySelectorAll("[data-toc-link]"));
+    const headings = Array.from(
+      document.querySelectorAll("#article h2[id], #article h3[id], #article h4[id]")
+    );
+    if (!links.length || !headings.length) return;
+
+    let raf = 0;
+
+    function update() {
+      raf = 0;
+      const offset = 120;
+      let current = headings[0];
+
+      for (const heading of headings) {
+        if (heading.getBoundingClientRect().top <= offset) current = heading;
+        else break;
+      }
+
+      const activeId = current?.id ?? "";
+      for (const link of links) {
+        const href = link.getAttribute("href") ?? "";
+        let target = href.slice(1);
+        try {
+          target = decodeURIComponent(target);
+        } catch {}
+        link.classList.toggle("toc-active", target === activeId);
+      }
+    }
+
+    function onScroll() {
+      if (!raf) raf = requestAnimationFrame(update);
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    update();
+
+    document.addEventListener(
+      "astro:before-swap",
+      () => {
+        window.removeEventListener("scroll", onScroll);
+        window.removeEventListener("resize", onScroll);
+        if (raf) cancelAnimationFrame(raf);
+      },
+      { once: true }
+    );
+  }
+  initTocSpy();
 </script>
 
 <style>
