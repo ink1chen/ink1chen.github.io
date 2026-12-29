@@ -11,6 +11,6 @@ Currently learning:
 - **Cloud security**: learning the fundamentals
 - **Web security & Bug Bounty**
 
-In the age of AI, maybe 90% of content no longer matters, but I still want to record my past learning process and leave some traces behind. As for the future, we'll see.
+ai时代下，可能90%的内容已经没有什么意义，但还是想记录一下以前学习的过程，留下点过去的踪迹，至于以后只能再说以后了。
 
-Since most of this is notes on my learning process, readability may be poor. Apologies for that.
+因为多数以学习过程记录为主，所以阅读性可能会比较差，致歉一下。
