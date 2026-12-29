@@ -1,18 +1,16 @@
 ---
 layout: ../layouts/AboutLayout.astro
-title: "关于"
+title: "About"
 description: "About me"
 ---
 
-白帽黑客，关注漏洞研究与攻防技术。
+Currently learning:
 
-目前正在学习的方向：
+- **Fully automated AI penetration testing**: chaining AI / agents across reconnaissance, vulnerability discovery, and validation to explore automated pentesting workflows
+- **AI security**: prompt injection, and the security of LLM and agent applications themselves
+- **Cloud security**: learning the fundamentals
+- **Web security & Bug Bounty**
 
-- **全自动化 AI 渗透测试**：用 AI / Agent 串联信息收集、漏洞发现与验证，探索自动化渗透的流程
-- **AI 安全**：提示词注入，以及大模型与 Agent 应用自身的安全问题
-- **云安全**：基础云安全学习
-- **Web 安全与 Bug Bounty**
+In the age of AI, maybe 90% of content no longer matters, but I still want to record my past learning process and leave some traces behind. As for the future, we'll see.
 
-ai时代下，可能90%的内容已经没有什么意义，但还是想记录一下以前学习的过程，留下点过去的踪迹，至于以后只能再说以后了。
-
-因为多数以学习过程记录为主，所以阅读性可能会比较差，致歉一下。
+Since most of this is notes on my learning process, readability may be poor. Apologies for that.
